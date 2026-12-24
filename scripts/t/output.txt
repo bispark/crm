@@ -1,0 +1,373 @@
+object(stdClass)#54 (2) {
+  ["items"]=>
+  array(1) {
+    [0]=>
+    object(stdClass)#53 (50) {
+      ["href"]=>
+      string(64) "https://cvelectronics-sandbox.fixably.com/api/v3/orders/20000035"
+      ["id"]=>
+      int(20000035)
+      ["identifier"]=>
+      string(0) ""
+      ["provider"]=>
+      string(0) ""
+      ["isClosed"]=>
+      bool(false)
+      ["closedAt"]=>
+      NULL
+      ["isInside"]=>
+      bool(false)
+      ["isDraft"]=>
+      bool(false)
+      ["internalLocation"]=>
+      string(8) "CUSTOMER"
+      ["transitOrigin"]=>
+      NULL
+      ["currentInsideTime"]=>
+      NULL
+      ["totalInsideTime"]=>
+      int(96)
+      ["priority"]=>
+      string(6) "NORMAL"
+      ["tags"]=>
+      array(0) {
+      }
+      ["createdAt"]=>
+      string(25) "2023-07-15T06:40:08+00:00"
+      ["updatedAt"]=>
+      string(25) "2026-07-07T09:52:25+00:00"
+      ["notes"]=>
+      object(stdClass)#55 (5) {
+        ["limit"]=>
+        int(25)
+        ["offset"]=>
+        NULL
+        ["totalItems"]=>
+        int(0)
+        ["items"]=>
+        array(0) {
+        }
+        ["href"]=>
+        string(70) "https://cvelectronics-sandbox.fixably.com/api/v3/orders/20000035/notes"
+      }
+      ["orderedBy"]=>
+      NULL
+      ["handledBy"]=>
+      NULL
+      ["reference"]=>
+      string(4) "1019"
+      ["internalReference"]=>
+      string(4) "1019"
+      ["magic"]=>
+      string(32) "b439f0b419a4f9d0364bc07799af85d2"
+      ["customReference"]=>
+      string(0) ""
+      ["customReference2"]=>
+      string(0) ""
+      ["serviceType"]=>
+      NULL
+      ["device"]=>
+      NULL
+      ["customer"]=>
+      NULL
+      ["insuranceCompany"]=>
+      NULL
+      ["insuranceClaimNumber"]=>
+      NULL
+      ["contact"]=>
+      object(stdClass)#56 (5) {
+        ["fullName"]=>
+        string(0) ""
+        ["company"]=>
+        string(0) ""
+        ["phoneNumber"]=>
+        string(0) ""
+        ["emailAddress"]=>
+        string(0) ""
+        ["method"]=>
+        string(1) "U"
+      }
+      ["status"]=>
+      object(stdClass)#57 (10) {
+        ["href"]=>
+        string(59) "https://cvelectronics-sandbox.fixably.com/api/v3/statuses/1"
+        ["id"]=>
+        int(1)
+        ["name"]=>
+        string(9) "New Order"
+        ["description"]=>
+        string(9) "New Order"
+        ["type"]=>
+        string(8) "IN_QUEUE"
+        ["liable"]=>
+        string(16) "SERVICE_PROVIDER"
+        ["isEnabled"]=>
+        bool(true)
+        ["isDefault"]=>
+        bool(false)
+        ["queue"]=>
+        object(stdClass)#58 (1) {
+          ["href"]=>
+          string(58) "https://cvelectronics-sandbox.fixably.com/api/v3/queues/19"
+        }
+        ["custom"]=>
+        object(stdClass)#59 (1) {
+          ["description"]=>
+          string(0) ""
+        }
+      }
+      ["queue"]=>
+      object(stdClass)#60 (6) {
+        ["href"]=>
+        string(58) "https://cvelectronics-sandbox.fixably.com/api/v3/queues/19"
+        ["id"]=>
+        int(19)
+        ["name"]=>
+        string(20) "Received in location"
+        ["description"]=>
+        string(20) "Received in location"
+        ["enabled"]=>
+        bool(true)
+        ["statuses"]=>
+        object(stdClass)#61 (1) {
+          ["href"]=>
+          string(67) "https://cvelectronics-sandbox.fixably.com/api/v3/queues/19/statuses"
+        }
+      }
+      ["location"]=>
+      object(stdClass)#62 (1) {
+        ["href"]=>
+        string(60) "https://cvelectronics-sandbox.fixably.com/api/v3/locations/1"
+      }
+      ["store"]=>
+      NULL
+      ["delivery"]=>
+      NULL
+      ["shipments"]=>
+      object(stdClass)#63 (5) {
+        ["limit"]=>
+        int(25)
+        ["offset"]=>
+        NULL
+        ["totalItems"]=>
+        int(0)
+        ["items"]=>
+        array(0) {
+        }
+        ["href"]=>
+        string(74) "https://cvelectronics-sandbox.fixably.com/api/v3/orders/20000035/shipments"
+      }
+      ["lines"]=>
+      object(stdClass)#64 (5) {
+        ["limit"]=>
+        int(25)
+        ["offset"]=>
+        int(0)
+        ["totalItems"]=>
+        int(1)
+        ["items"]=>
+        array(1) {
+          [0]=>
+          object(stdClass)#65 (33) {
+            ["href"]=>
+            string(73) "https://cvelectronics-sandbox.fixably.com/api/v3/orders/20000035/lines/12"
+            ["id"]=>
+            int(12)
+            ["code"]=>
+            string(6) "DAEC01"
+            ["name"]=>
+            string(33) "DAF VIC1, VIC2, VIC3 BCM - Repair"
+            ["product"]=>
+            object(stdClass)#66 (38) {
+              ["href"]=>
+              string(59) "https://cvelectronics-sandbox.fixably.com/api/v3/products/7"
+              ["id"]=>
+              int(7)
+              ["code"]=>
+              string(6) "DAEC01"
+              ["partNumber"]=>
+              string(6) "DAEC01"
+              ["ean"]=>
+              NULL
+              ["name"]=>
+              string(33) "DAF VIC1, VIC2, VIC3 BCM - Repair"
+              ["description"]=>
+              string(0) ""
+              ["family"]=>
+              NULL
+              ["line"]=>
+              NULL
+              ["version"]=>
+              NULL
+              ["type"]=>
+              int(0)
+              ["typeString"]=>
+              string(7) "Service"
+              ["category"]=>
+              int(7)
+              ["categoryString"]=>
+              string(17) "Body Module - BCM"
+              ["vat"]=>
+              string(5) "20.00"
+              ["web"]=>
+              NULL
+              ["purchaseStockPrice"]=>
+              string(4) "0.00"
+              ["purchaseExchangePrice"]=>
+              string(4) "0.00"
+              ["stockPrice"]=>
+              string(6) "295.00"
+              ["exchangePrice"]=>
+              string(4) "0.00"
+              ["manufacturer"]=>
+              string(0) ""
+              ["markup"]=>
+              string(4) "0.00"
+              ["serialized"]=>
+              bool(false)
+              ["autoGenerateSerialNumber"]=>
+              bool(false)
+              ["fixed"]=>
+              bool(false)
+              ["tags"]=>
+              NULL
+              ["eeeCode"]=>
+              NULL
+              ["provider"]=>
+              NULL
+              ["identifier"]=>
+              NULL
+              ["customFields"]=>
+              object(stdClass)#67 (3) {
+                ["vehicle-type"]=>
+                string(3) "DAF"
+                ["product-term"]=>
+                string(3) "BCM"
+                ["master-part"]=>
+                string(3) "MP4"
+              }
+              ["createdAt"]=>
+              string(25) "2023-06-05T08:23:59+00:00"
+              ["updatedAt"]=>
+              string(25) "2025-09-03T15:45:33+00:00"
+              ["visibleOnPrintouts"]=>
+              bool(true)
+              ["wholeUnitReplacement"]=>
+              bool(false)
+              ["laborTier"]=>
+              NULL
+              ["minimumQuantity"]=>
+              NULL
+              ["desiredQuantity"]=>
+              NULL
+              ["pricingOptions"]=>
+              NULL
+            }
+            ["priceRange"]=>
+            string(5) "STOCK"
+            ["quantity"]=>
+            string(1) "5"
+            ["quantityCharged"]=>
+            string(1) "5"
+            ["quantityDispatched"]=>
+            string(1) "5"
+            ["price"]=>
+            string(6) "295.00"
+            ["vat"]=>
+            string(2) "20"
+            ["discount"]=>
+            string(4) "0.00"
+            ["notes"]=>
+            string(0) ""
+            ["isHidden"]=>
+            bool(false)
+            ["serialNumber"]=>
+            NULL
+            ["originalSerialNumber"]=>
+            NULL
+            ["imeiNumber"]=>
+            NULL
+            ["extNumber"]=>
+            NULL
+            ["originalPartNumber"]=>
+            NULL
+            ["pricingOption"]=>
+            NULL
+            ["purchasePrice"]=>
+            string(4) "0.00"
+            ["total0"]=>
+            string(7) "1475.00"
+            ["total"]=>
+            string(7) "1770.00"
+            ["totalCharged0"]=>
+            string(7) "1475.00"
+            ["totalCharged"]=>
+            string(4) "6.00"
+            ["totalRemaining0"]=>
+            string(4) "0.00"
+            ["totalRemaining"]=>
+            string(4) "0.00"
+            ["statusCode"]=>
+            NULL
+            ["statusCodeDescription"]=>
+            NULL
+            ["status"]=>
+            NULL
+            ["visibleForCustomer"]=>
+            bool(true)
+            ["stock"]=>
+            NULL
+            ["customFields"]=>
+            object(stdClass)#68 (0) {
+            }
+          }
+        }
+        ["href"]=>
+        string(70) "https://cvelectronics-sandbox.fixably.com/api/v3/orders/20000035/lines"
+      }
+      ["tasks"]=>
+      object(stdClass)#69 (1) {
+        ["href"]=>
+        string(70) "https://cvelectronics-sandbox.fixably.com/api/v3/orders/20000035/tasks"
+      }
+      ["total"]=>
+      string(7) "1770.00"
+      ["total0"]=>
+      string(7) "1475.00"
+      ["totalCharged"]=>
+      string(7) "1770.00"
+      ["totalRemaining"]=>
+      string(4) "0.00"
+      ["trackingNumber"]=>
+      string(0) ""
+      ["inboundTrackingNumber"]=>
+      string(0) ""
+      ["customFields"]=>
+      object(stdClass)#70 (3) {
+        ["1st-technician-paused"]=>
+        bool(true)
+        ["service-type"]=>
+        array(1) {
+          [0]=>
+          string(19) "Warranty - Accepted"
+        }
+        ["2nd-technician"]=>
+        string(11) "Steve Coupe"
+      }
+      ["costEstimates"]=>
+      object(stdClass)#71 (1) {
+        ["href"]=>
+        string(78) "https://cvelectronics-sandbox.fixably.com/api/v3/cost-estimates/order/20000035"
+      }
+      ["repair"]=>
+      NULL
+      ["isRepeatRepair"]=>
+      bool(false)
+      ["targetGradeId"]=>
+      NULL
+      ["economicsMode"]=>
+      NULL
+    }
+  }
+  ["totalItems"]=>
+  int(1)

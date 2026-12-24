@@ -1,0 +1,64 @@
+Option Explicit
+
+Private Const API_URL As String = "https://sandbox.cvelectronics.co.uk/api01/save_worksheet"
+Private Const API_KEY As String = "abc123"
+
+Public Sub SendWorksheetDataToApi()
+    On Error GoTo ErrHandler
+    Dim ws As Worksheet
+    Dim workbookName As String
+    Dim savedBy As String
+    Dim http As Object
+    Dim body As String
+    Dim lastRow As Long
+    Dim lastCol As Long
+    Dim r As Long
+    Dim c As Long
+    Dim k As String
+
+    workbookName = ThisWorkbook.Name
+    savedBy = Environ$("Username")
+
+    body = "{"
+    body = body & """workbookName"":""" & CleanJsonText(workbookName) & ""","
+    body = body & """savedBy"":""" & CleanJsonText(savedBy) & ""","
+
+    Set ws = ThisWorkbook.Worksheets(1)
+    lastRow = ws.Cells(ws.Rows.Count, 1).End(xlUp).Row
+    lastCol = ws.Cells(1, ws.Columns.Count).End(xlToLeft).Column
+    If lastRow < 2 Then Exit Sub
+
+
+
+    body = body & """data"":["
+    For r = 2 To lastRow
+        body = body & "{"
+        For c = 1 To lastCol
+            k = CStr(ws.Cells(1, c).Value)
+            If k = "" Then k = "Column" & CStr(c)
+            body = body & """" & CleanJsonText(k) & """:""" & CleanJsonText(ws.Cells(r, c).Text) & """"
+            If c < lastCol Then body = body & ","
+        Next c
+        body = body & "}"
+        If r < lastRow Then body = body & ","
+    Next r
+    body = body & "]}"
+
+    Set http = CreateObject("MSXML2.XMLHTTP")
+    http.Open "POST", API_URL, False
+    http.setRequestHeader "apiKey", API_KEY
+    http.setRequestHeader "Content-Type", "application/json"
+    http.Send body
+    If CLng(http.Status) < 200 Or CLng(http.Status) >= 300 Then MsgBox "Upload failed. HTTP status: " & http.Status, vbExclamation, "API Upload"
+    Exit Sub
+ErrHandler:
+    MsgBox "Upload failed: " & Err.Description, vbExclamation, "API Upload"
+End Sub
+
+Private Function CleanJsonText(ByVal s As String) As String
+    s = Replace(s, """", "'")
+    s = Replace(s, vbCrLf, " ")
+    s = Replace(s, vbCr, " ")
+    s = Replace(s, vbLf, " ")
+    CleanJsonText = s
+End Function

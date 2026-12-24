@@ -1,0 +1,23 @@
+MAILTO=""
+#CRON_TZ=Europe/London
+*/1 * * * * /usr/local/bin/php /home/nywyc7j2fhuj/public_html/crm.cvelectronics.co.uk/scripts/cron-1.php
+*/1 * * * * /usr/local/bin/php /home/nywyc7j2fhuj/public_html/crm.cvelectronics.co.uk/scripts/cron-1-1.php
+
+*/5 * * * * /usr/local/bin/php /home/nywyc7j2fhuj/public_html/crm.cvelectronics.co.uk/scripts/cron-5.php
+
+*/15 * * * * /usr/local/bin/php /home/nywyc7j2fhuj/public_html/crm.cvelectronics.co.uk/scripts/cron-15.php
+
+*/30 * * * * /usr/local/bin/php /home/nywyc7j2fhuj/public_html/crm.cvelectronics.co.uk/scripts/cron-30.php
+
+0 * * * * /usr/local/bin/php /home/nywyc7j2fhuj/public_html/crm.cvelectronics.co.uk/scripts/cron-60.php
+
+0 0 * * * /usr/local/bin/php /home/nywyc7j2fhuj/public_html/crm.cvelectronics.co.uk/scripts/cron-midnight.php
+
+0 22 * * * /usr/local/bin/php /home/nywyc7j2fhuj/public_html/crm.cvelectronics.co.uk/scripts/cron-early-morning.php
+
+0 0 * * 0 /usr/local/bin/php /home/nywyc7j2fhuj/public_html/crm.cvelectronics.co.uk/scripts/cron-sunday-midnight.php
+
+
+
+#*/2 * * * * /usr/local/bin/php /home/nywyc7j2fhuj/public_html/sandbox.cvelectronics.co.uk/scripts/cron-1.php
+#*/5 * * * * /usr/local/bin/php /home/nywyc7j2fhuj/public_html/sandbox.cvelectronics.co.uk/scripts/cron-60.php

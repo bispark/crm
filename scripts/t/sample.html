@@ -1,0 +1,309 @@
+tml>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+
+  <title>CRM - CV Electronics</title>
+  <meta content="" name="description">
+  <meta content="" name="keywords">
+
+  <!-- Favicons -->
+  <link id="favicon" href="http://localhost/~mhegde/crm/resources/img/favicon.png" rel="icon">
+  <link href="http://localhost/~mhegde/crm/resources/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+
+  <link href="https://fonts.gstatic.com" rel="preconnect">
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Nunito:300,300i,400,400i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i" rel="stylesheet">
+
+  <link href="http://localhost/~mhegde/crm/resources/assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="http://localhost/~mhegde/crm/resources/assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+
+  <link href="http://localhost/~mhegde/crm/resources/assets/vendor/simple-datatables/style.css" rel="stylesheet">
+
+
+  <link href="http://localhost/~mhegde/crm/resources/assets/css/style.css" rel="stylesheet">
+  <link href="http://localhost/~mhegde/crm/resources/css/main.css" rel="stylesheet">
+
+
+
+
+
+  <link type="text/css" href="http://localhost/~mhegde/crm/resources/css/main.css" rel="stylesheet">
+
+
+</head>
+
+<body class="">
+
+
+
+  <main  id="main1" class="main">
+
+
+
+<div class="container">
+
+	<div class="col-lg-12 col-md-12 d-flex flex-column align-items-left ps-5">
+
+		<div class="d-flex justify-content-between align-items-center pt-4 pb-4">
+        <a href="http://localhost/~mhegde/crm/auth/login" >
+          <img src="http://localhost/~mhegde/crm/resources/img/cve-logo-large.png" alt="" width="360px;">
+        </a>
+
+      </div><!-- End Logo -->
+
+		<div class=" mt-4 mb-4 d-flex justify-content-between align-items-center">
+
+			<div class="pagetitle my-4">
+				<h1>Repair Request Form</h1>
+			</div>
+
+		</div>
+
+
+
+
+
+
+		<div class="card mb-3 mt-3">
+
+			<div class="card-body">
+				<div class="row mb-3 pt-3">
+					<p class="info-label" > Fields marked (*) are mandatory.</p>
+				</div>
+
+
+
+
+
+
+				<form action="http://localhost/~mhegde/crm/repair_request/index/69caa6269aeee" method="post" class="row mt-3 needs-validation" accept-charset="utf-8" novalidate>
+
+
+					<div class="row mb-3">
+  <label for="contact_name" class="col-md-4 col-lg-3 col-form-label">Contact Name: <span class="crm-required">*</span></label>
+  <div class="col-md-8 col-lg-4">
+    <input type="text" name="contact_name" id="contact_name" class="form-control"  value="Bispark Dev"
+    onblur="crm.util.validate_input(this, 'contact name')"
+    />
+
+  </div>
+</div> <!--end of row -->
+
+<div class="row mb-3">
+  <label for="company" class="col-md-4 col-lg-3 col-form-label">Company: <span class="crm-required">*</span></label>
+  <div class="col-md-8 col-lg-4">
+    <input type="text" name="company" id="company" class="form-control"  value="Lapsed Customer Comp"
+    onblur="crm.util.validate_input(this, 'company')"
+    />
+
+  </div>
+</div> <!--end of row -->
+
+<div class="row mb-3">
+  <label for="address1" class="col-md-4 col-lg-3 col-form-label">Address (Line 1): <span class="crm-required">*</span></label>
+  <div class="col-md-8 col-lg-4">
+    <input type="text" name="address1" id="address1" class="form-control"  value="Address (Line 1)"
+    onblur="crm.util.validate_input(this, 'address')"
+    />
+
+
+  </div>
+</div> <!--end of row -->
+
+<div class="row mb-3">
+  <label for="address2" class="col-md-4 col-lg-3 col-form-label">Address (Line 2): <span class="crm-required"></span></label>
+  <div class="col-md-8 col-lg-4">
+    <input type="text" name="address2" id="address2" class="form-control"  value="line 2"
+    onblur="crm.util.validate_input(this, 'address')"
+    />
+
+  </div>
+</div> <!--end of row -->
+
+<div class="row mb-3">
+  <label for="postcode" class="col-md-4 col-lg-3 col-form-label">Postcode / Zip: <span class="crm-required">*</span></label>
+  <div class="col-md-8 col-lg-4">
+    <input type="text" name="postcode" id="postcode" class="form-control"  value="abc"
+    onblur="crm.util.validate_input(this, 'postcode')"
+    />
+
+  </div>
+</div> <!--end of row -->
+
+<div class="row mb-3">
+  <label for="state" class="col-md-4 col-lg-3 col-form-label">County / State: <span class="crm-required"></span></label>
+  <div class="col-md-8 col-lg-4">
+    <input type="text" name="state" id="state" class="form-control"  value="state"
+    onblur="crm.util.validate_input(this, 'state')"
+    />
+    <div class="crm-field-info-text" id="info_state"></div>    <div class="clearfix"></div>
+    <div id="check_state" class="crm-field-error"></div>    <div class="clearfix"></div>
+  </div>
+</div> <!--end of row -->
+
+<div class="row mb-3">
+  <label for="country" class="col-md-4 col-lg-3 col-form-label">Country: <span class="crm-required">*</span></label>
+  <div class="col-md-8 col-lg-4">
+    <input type="text" name="country" id="country" class="form-control"  value="GB"
+    onblur="crm.util.validate_input(this, 'country')"
+    />
+
+  </div>
+</div> <!--end of row -->
+
+<div class="row mb-3">
+  <label for="phone" class="col-md-4 col-lg-3 col-form-label">Contact Phone: <span class="crm-required">*</span></label>
+  <div class="col-md-8 col-lg-4">
+    <input type="text" name="phone" id="phone" class="form-control"  value="123456789001"
+    onblur="crm.util.validate_input(this, 'phone')"
+    />
+    <div class="crm-field-info-text" id="info_phone"></div>    <div class="clearfix"></div>
+    <div id="check_phone" class="crm-field-error"></div>    <div class="clearfix"></div>
+  </div>
+</div> <!--end of row -->
+
+<div class="row mb-3">
+  <label for="email" class="col-md-4 col-lg-3 col-form-label">Email: <span class="crm-required">*</span></label>
+  <div class="col-md-8 col-lg-4">
+    <input type="text" name="email" id="email" class="form-control"  value=""
+    onblur="crm.util.validate_input(this, 'email')"
+    />
+
+  </div>
+</div> <!--end of row -->
+					<div class="row mb-3">
+  <label for="make" class="col-md-4 col-lg-3 col-form-label">Make: <span class="crm-required"></span></label>
+  <div class="col-md-8 col-lg-4">
+    <input type="text" name="make" id="make" class="form-control"  value="Make"
+    onblur="crm.util.validate_input(this, 'make')"
+    />
+
+  </div>
+</div> <!--end of row -->
+
+
+
+<div class="row mb-3">
+  <label for="model" class="col-md-4 col-lg-3 col-form-label">Vehicle Model: <span class="crm-required"></span></label>
+  <div class="col-md-8 col-lg-4">
+    <input type="text" name="model" id="model" class="form-control"  value="model"
+    onblur="crm.util.validate_input(this, 'model')"
+    />
+
+  </div>
+</div> <!--end of row -->
+
+
+<div class="row mb-3">
+  <label for="registration_number" class="col-md-4 col-lg-3 col-form-label">Vehicle Reg Number: <span class="crm-required"></span></label>
+  <div class="col-md-8 col-lg-4">
+    <input type="text" name="registration_number" id="registration_number" class="form-control"  value="reg number"
+    onblur="crm.util.validate_input(this, 'registration_number')"
+    />
+
+  </div>
+</div> <!--end of row -->
+
+
+
+<div class="row mb-3">
+  <label for="chassis_number" class="col-md-4 col-lg-3 col-form-label">Vehicle Chassis Number: <span class="crm-required"></span></label>
+  <div class="col-md-8 col-lg-4">
+    <input type="text" name="chassis_number" id="chassis_number" class="form-control"  value="chassis num"
+    onblur="crm.util.validate_input(this, 'chassis_number')"
+    />
+
+  </div>
+</div> <!--end of row -->
+
+
+
+
+					<div class="row mb-3">
+						<label for="is_return_collection_address_same" class="col-md-4 col-lg-3 col-form-label">Is Your Return Address Same as Collection Address? <span class="crm-required"></span></label>
+						<div class="col-md-8 col-lg-4">
+							<input type="checkbox" name="is_return_collection_address_same" id="is_return_collection_address_same"  value="1"  /> Yes
+
+							<div class="crm-field-info-text" id="info_is_return_collection_address_same"></div>							<div class="clearfix"></div>
+							<div id="check_is_return_collection_address_same" class="crm-field-error"></div>							<div class="clearfix"></div>
+						</div>
+					</div> <!--end of row -->
+
+					<div class="row mb-3">
+						<label for="is_billing_collection_address_same" class="col-md-4 col-lg-3 col-form-label">Is Your Billing Address Same as Collection Address? <span class="crm-required"></span></label>
+						<div class="col-md-8 col-lg-4">
+							<input type="checkbox" name="is_billing_collection_address_same" id="is_billing_collection_address_same"  value="1"  /> Yes
+
+
+						</div>
+					</div> <!--end of row -->
+
+					<div class="row mb-3">
+						<label for="is_vehicle_diagnostices_attached" class="col-md-4 col-lg-3 col-form-label">Are Your Full Vehicle Diagnostics Printed & Attached? <span class="crm-required"></span></label>
+						<div class="col-md-8 col-lg-4">
+							<input type="checkbox" name="is_vehicle_diagnostices_attached" id="is_vehicle_diagnostices_attached"  value="1"  /> Yes
+
+
+						</div>
+					</div> <!--end of row -->
+
+
+					<div class="row mb-3">
+								<label for="repair_description"  class="form-label">Description of Item/s for Repair: <span class="crm-required"></span></label>
+
+								<textarea name="repair_description" cols="5" rows="3" id="repair_description" class="form-control" onblur="crm.util.validate_input(this, 'repair description')" >rep</textarea>
+
+								<div class="crm-field-info-text" id="info_repair_description"></div>								<div class="clearfix"></div>
+								<div id="check_repair_description" class="crm-field-error"></div>								<div class="clearfix"></div>
+					</div> <!--end of row -->
+
+					<div class="row mb-3">
+								<label for="fault_description"  class="form-label">Description of Fault/s: <span class="crm-required"></span></label>
+
+								<textarea name="fault_description" cols="5" rows="3" id="fault_description" class="form-control" onblur="crm.util.validate_input(this, 'fault description')" >fau</textarea>
+
+
+					</div> <!--end of row -->
+
+					<div class="row mb-3">
+						<label for="reference" class="col-md-4 col-lg-3 col-form-label">Order / Reference Number: <span class="crm-required">*</span></label>
+						<div class="col-md-8 col-lg-4">
+
+							<input type="text" name="reference" id="reference" class="form-control"  value="20000018"
+							onblur="crm.util.validate_input(this, 'reference')"
+							/>
+
+					</div> <!--end of row -->
+
+
+
+				</form>
+			</div> <!-- end of card body -->
+		</div> <!-- end of card -->
+	</div> <!--end of col-12 -->
+
+
+</div> <!-- end of container inside -->
+
+
+<section class="section register  d-flex flex-column align-items-center justify-content-center py-4">
+  <div class="credits">&copy; Copyright CV Electronics. All Rights Reserved</div>
+</section>
+
+
+
+  </main><!-- End #main -->
+
+
+  <script src="http://localhost/~mhegde/crm/resources/assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+
+
+
+
+
+</body>
+
+</html>

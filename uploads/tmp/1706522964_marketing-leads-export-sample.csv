@@ -1,0 +1,6 @@
+﻿"Campaign Name","Contact Name","Company Name","Job Title","Address","Country","Postcode","Industry","Vehicles",Sites
+"Campaign1","fname1 lname","ABC1 corpn",ceo,"#1, example street, address line2","UK", "EC1A 1AL", "some industry1", "Iveco, Bus & Coach","example1.com, example2.com"
+"Campaign2","fname2 lname","ABC2 corpn",ceo,"#2, example street, address line2","UK", "EC1A 2AL", "some industry2", "Iveco, Bus & Coach","example3.com, example4.com"
+"Campaign3","fname3 lname","ABC3 corpn",ceo,"#3, example street, address line2","UK", "EC1A 3AL", "some industry3", "Iveco, Bus & Coach","example5.com, example6.com"
+"Campaign4","fname4 lname","ABC4 corpn",ceo,"#4, example street, address line2","UK", "EC1A 4AL", "some industry4", "Iveco, Bus & Coach","example7.com, example8.com"
+"Campaign5","fname5 lname","ABC5 corpn",ceo,"#5, example street, address line2","UK", "EC1A 5AL", "some industry5", "Iveco, Bus & Coach","example9.com, example10.com"

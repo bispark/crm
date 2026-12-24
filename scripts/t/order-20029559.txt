@@ -1,0 +1,2193 @@
+
+object(stdClass)#53 (2) {
+  ["items"]=>
+  array(1) {
+    [0]=>
+    object(stdClass)#52 (50) {
+      ["href"]=>
+      string(56) "https://cvelectronics.fixably.com/api/v3/orders/20029559"
+      ["id"]=>
+      int(20029559)
+      ["identifier"]=>
+      string(0) ""
+      ["provider"]=>
+      string(0) ""
+      ["isClosed"]=>
+      bool(false)
+      ["closedAt"]=>
+      NULL
+      ["isInside"]=>
+      bool(true)
+      ["isDraft"]=>
+      bool(false)
+      ["internalLocation"]=>
+      string(7) "SERVICE"
+      ["transitOrigin"]=>
+      NULL
+      ["currentInsideTime"]=>
+      int(2868083)
+      ["totalInsideTime"]=>
+      int(2868083)
+      ["priority"]=>
+      string(6) "NORMAL"
+      ["tags"]=>
+      array(0) {
+      }
+      ["createdAt"]=>
+      string(25) "2026-06-16T12:41:52+00:00"
+      ["updatedAt"]=>
+      string(25) "2026-07-20T10:39:22+00:00"
+      ["notes"]=>
+      object(stdClass)#54 (5) {
+        ["limit"]=>
+        int(25)
+        ["offset"]=>
+        NULL
+        ["totalItems"]=>
+        int(28)
+        ["items"]=>
+        array(25) {
+          [0]=>
+          object(stdClass)#55 (9) {
+            ["href"]=>
+            string(69) "https://cvelectronics.fixably.com/api/v3/orders/20029559/notes/287122"
+            ["id"]=>
+            int(287122)
+            ["type"]=>
+            string(5) "ISSUE"
+            ["title"]=>
+            string(0) ""
+            ["text"]=>
+            string(299) "Part:Daf CF Ecu
+Reg No.:TO FOLLOW
+Description of Fault:Limp mode
+Frequency of Fault:Intermittant
+Repair Form Discussed / Requested:no
+Diagnostic Requested:no
+Notes:
+The customer knows that if faults are not reported then the unit will go through a standard remanufacturing process, Confirm:no"
+            ["visibility"]=>
+            string(6) "HIDDEN"
+            ["report"]=>
+            bool(false)
+            ["createdAt"]=>
+            string(25) "2026-06-16T11:43:16+00:00"
+            ["createdBy"]=>
+            object(stdClass)#56 (12) {
+              ["href"]=>
+              string(51) "https://cvelectronics.fixably.com/api/v3/users/9195"
+              ["id"]=>
+              int(9195)
+              ["firstName"]=>
+              string(5) "James"
+              ["lastName"]=>
+              string(8) "Harrison"
+              ["email"]=>
+              string(25) "james@cvelectronics.co.uk"
+              ["phone"]=>
+              string(11) "01246925500"
+              ["active"]=>
+              bool(true)
+              ["username"]=>
+              string(25) "james@cvelectronics.co.uk"
+              ["identifier"]=>
+              string(0) ""
+              ["defaultLocation"]=>
+              object(stdClass)#57 (1) {
+                ["href"]=>
+                string(52) "https://cvelectronics.fixably.com/api/v3/locations/1"
+              }
+              ["defaultStore"]=>
+              NULL
+              ["roles"]=>
+              object(stdClass)#58 (1) {
+                ["href"]=>
+                string(61) "https://cvelectronics.fixably.com/api/v3/customers/9195/roles"
+              }
+            }
+          }
+          [1]=>
+          object(stdClass)#59 (9) {
+            ["href"]=>
+            string(69) "https://cvelectronics.fixably.com/api/v3/orders/20029559/notes/287230"
+            ["id"]=>
+            int(287230)
+            ["type"]=>
+            string(5) "EMAIL"
+            ["title"]=>
+            string(36) "Email sent to jbplantdevon@gmail.com"
+            ["text"]=>
+            string(2997) "Hi John,
+
+Your unit/s has been received and are currently been booked in.
+We will then start the remanufacturing process and report back to you shortly.
+You can then monitor the progress of your repair on our customer portal.
+
+https://cvelectronics.repairportal.com/
+
+Please ensure you have advised us of the faults you are experiencing and provided
+any diagnostics you have available (can be uploaded on the portal or emailed to
+sales@cvelectronics.co.uk)
+
+We will contact you once the unit is complete to arrange dispatch.
+
+Kind Regards,
+
+CV Electronics Ltd
+
+| T 01246 925500 | E sales@cvelectronics.co.uk | W www.cvelectronics.co.uk | FB facebook.com/cvelectronicsltd |
+
+CV Electronics Ltd
+Unit 1 McGregors Way
+Turnoaks Business Park
+Chesterfield
+S40 2WB
+
+Company No. 12471495 VAT No. 345 8092 83
+This email and any attachments to it may be confidential and are intended solely for the use of the individual to whom it is addressed. Any views or opinions expressed are solely those of the author and do not necessarily represent those of Commercial Vehicle Electronics Ltd.
+
+You can see our full T & C's
+If you are not the intended recipient of this email, you must neither take any action based upon its contents, nor copy or show it to anyone.
+
+Please contact the sender if you believe you have received this email in error.
+
+CV Electronics Ltd (the seller) accepts no liability for any loss or damage to your property in transit to the seller, by using our free collection service,
+you are acknowledging the liability for any loss or damage to your property in transit is (yours) the buyers.
+
+CV Electronics Ltd (the seller) accepts no liability for any delay, loss or damage to your property in transit to the seller, by using our free collection service, you are acknowledging the liability for any loss or damage to your property in transit is (yours) the buyers.
+
+https://www.facebook.com/cvelectronicsltd
+
+| T  01246 925500 | E  dave@cvelectronics.co.uk | W  www.cvelectronics.co.uk
+FB facebook.com/cvelectronicsltd |
+
+CV Electronics Ltd
+Unit 1 McGregors Way
+Turnoaks Business Park
+Chesterfield
+S40 2WB
+
+Company No. 12471495 VAT No.345 8092 83
+This email and any attachments to it may be confidential and are intended solely for the use of the individual to whom it is addressed. Any views or opinions expressed are solely those of the author and do not necessarily represent those of Commercial Vehicle Electronics Ltd. You can see our full T & C's here If you are not the intended recipient of this email, you must neither take any action based upon its contents, nor copy or show it to anyone. Please contact the sender if you believe you have received this email in error.
+
+[You can see our full T & C's here](https://cvelectronics.co.uk/terms-and-conditions)
+
+If you are not the intended recipient of this email, you must neither take any action based upon its contents, nor copy or show it to anyone. Please contact the sender if you believe you have received this email in error."
+            ["visibility"]=>
+            string(7) "VISIBLE"
+            ["report"]=>
+            bool(false)
+            ["createdAt"]=>
+            string(25) "2026-06-17T07:36:12+00:00"
+            ["createdBy"]=>
+            object(stdClass)#60 (12) {
+              ["href"]=>
+              string(51) "https://cvelectronics.fixably.com/api/v3/users/4141"
+              ["id"]=>
+              int(4141)
+              ["firstName"]=>
+              string(5) "Paula"
+              ["lastName"]=>
+              string(10) "Gelsthorpe"
+              ["email"]=>
+              string(25) "paula@cvelectronics.co.uk"
+              ["phone"]=>
+              string(11) "01246925500"
+              ["active"]=>
+              bool(true)
+              ["username"]=>
+              string(25) "paula@cvelectronics.co.uk"
+              ["identifier"]=>
+              string(0) ""
+              ["defaultLocation"]=>
+              object(stdClass)#61 (1) {
+                ["href"]=>
+                string(52) "https://cvelectronics.fixably.com/api/v3/locations/1"
+              }
+              ["defaultStore"]=>
+              NULL
+              ["roles"]=>
+              object(stdClass)#62 (1) {
+                ["href"]=>
+                string(61) "https://cvelectronics.fixably.com/api/v3/customers/4141/roles"
+              }
+            }
+          }
+          [2]=>
+          object(stdClass)#63 (9) {
+            ["href"]=>
+            string(69) "https://cvelectronics.fixably.com/api/v3/orders/20029559/notes/287697"
+            ["id"]=>
+            int(287697)
+            ["type"]=>
+            string(5) "OTHER"
+            ["title"]=>
+            string(0) ""
+            ["text"]=>
+            string(149) "Small grey connector slightly damaged, whilst the damaged area isn't large it could still affect the sealing of the connector allowing fluid ingress."
+            ["visibility"]=>
+            string(6) "HIDDEN"
+            ["report"]=>
+            bool(false)
+            ["createdAt"]=>
+            string(25) "2026-06-19T06:55:24+00:00"
+            ["createdBy"]=>
+            object(stdClass)#64 (12) {
+              ["href"]=>
+              string(51) "https://cvelectronics.fixably.com/api/v3/users/5086"
+              ["id"]=>
+              int(5086)
+              ["firstName"]=>
+              string(5) "Nigel"
+              ["lastName"]=>
+              string(6) "Harris"
+              ["email"]=>
+              string(25) "nigel@cvelectronics.co.uk"
+              ["phone"]=>
+              string(11) "01246925500"
+              ["active"]=>
+              bool(true)
+              ["username"]=>
+              string(25) "nigel@cvelectronics.co.uk"
+              ["identifier"]=>
+              string(0) ""
+              ["defaultLocation"]=>
+              object(stdClass)#65 (1) {
+                ["href"]=>
+                string(52) "https://cvelectronics.fixably.com/api/v3/locations/1"
+              }
+              ["defaultStore"]=>
+              NULL
+              ["roles"]=>
+              object(stdClass)#66 (1) {
+                ["href"]=>
+                string(61) "https://cvelectronics.fixably.com/api/v3/customers/5086/roles"
+              }
+            }
+          }
+          [3]=>
+          object(stdClass)#67 (9) {
+            ["href"]=>
+            string(69) "https://cvelectronics.fixably.com/api/v3/orders/20029559/notes/287702"
+            ["id"]=>
+            int(287702)
+            ["type"]=>
+            string(5) "EMAIL"
+            ["title"]=>
+            string(36) "Email sent to jbplantdevon@gmail.com"
+            ["text"]=>
+            string(1726) "Hi John,
+
+We have assessed the unit & the small grey connector is slightly damaged. Although the damaged area is not large it may still affect the connector’s ability to seal properly which could allow fluid ingress.
+
+REPAIR £595.00 + VAT
+REPLACEMENT CONNECTOR £85.00 + VAT
+
+Please let us know if you are happy to proceed.
+
+CV Electronics Ltd (the seller) accepts no liability for any delay, loss or damage to your property in transit to the seller, by using our free collection service, you are acknowledging the liability for any loss or damage to your property in transit is (yours) the buyers.
+
+https://www.facebook.com/cvelectronicsltd
+
+| T  01246 925500 | E  dave@cvelectronics.co.uk | W  www.cvelectronics.co.uk
+FB facebook.com/cvelectronicsltd |
+
+CV Electronics Ltd
+Unit 1 McGregors Way
+Turnoaks Business Park
+Chesterfield
+S40 2WB
+
+Company No. 12471495 VAT No.345 8092 83
+This email and any attachments to it may be confidential and are intended solely for the use of the individual to whom it is addressed. Any views or opinions expressed are solely those of the author and do not necessarily represent those of Commercial Vehicle Electronics Ltd. You can see our full T & C's here If you are not the intended recipient of this email, you must neither take any action based upon its contents, nor copy or show it to anyone. Please contact the sender if you believe you have received this email in error.
+
+[You can see our full T & C's here](https://cvelectronics.co.uk/terms-and-conditions)
+
+If you are not the intended recipient of this email, you must neither take any action based upon its contents, nor copy or show it to anyone. Please contact the sender if you believe you have received this email in error."
+            ["visibility"]=>
+            string(7) "VISIBLE"
+            ["report"]=>
+            bool(false)
+            ["createdAt"]=>
+            string(25) "2026-06-19T07:07:41+00:00"
+            ["createdBy"]=>
+            object(stdClass)#68 (12) {
+              ["href"]=>
+              string(51) "https://cvelectronics.fixably.com/api/v3/users/4141"
+              ["id"]=>
+              int(4141)
+              ["firstName"]=>
+              string(5) "Paula"
+              ["lastName"]=>
+              string(10) "Gelsthorpe"
+              ["email"]=>
+              string(25) "paula@cvelectronics.co.uk"
+              ["phone"]=>
+              string(11) "01246925500"
+              ["active"]=>
+              bool(true)
+              ["username"]=>
+              string(25) "paula@cvelectronics.co.uk"
+              ["identifier"]=>
+              string(0) ""
+              ["defaultLocation"]=>
+              object(stdClass)#69 (1) {
+                ["href"]=>
+                string(52) "https://cvelectronics.fixably.com/api/v3/locations/1"
+              }
+              ["defaultStore"]=>
+              NULL
+              ["roles"]=>
+              object(stdClass)#70 (1) {
+                ["href"]=>
+                string(61) "https://cvelectronics.fixably.com/api/v3/customers/4141/roles"
+              }
+            }
+          }
+          [4]=>
+          object(stdClass)#71 (9) {
+            ["href"]=>
+            string(69) "https://cvelectronics.fixably.com/api/v3/orders/20029559/notes/287703"
+            ["id"]=>
+            int(287703)
+            ["type"]=>
+            string(3) "SMS"
+            ["title"]=>
+            string(44) "Text message sent to JB Plant & Sweeper Hire"
+            ["text"]=>
+            string(326) "Hi John,
+
+We have assessed the unit & the small grey connector is slightly damaged. Although the damaged area is not large it may still affect the connector’s ability to seal properly which could allow fluid ingress.
+
+REPAIR £595.00 + VAT
+REPLACEMENT CONNECTOR £85.00 + VAT
+
+Please let us know if you are happy to proceed."
+            ["visibility"]=>
+            string(7) "VISIBLE"
+            ["report"]=>
+            bool(false)
+            ["createdAt"]=>
+            string(25) "2026-06-19T07:07:50+00:00"
+            ["createdBy"]=>
+            object(stdClass)#72 (12) {
+              ["href"]=>
+              string(51) "https://cvelectronics.fixably.com/api/v3/users/4141"
+              ["id"]=>
+              int(4141)
+              ["firstName"]=>
+              string(5) "Paula"
+              ["lastName"]=>
+              string(10) "Gelsthorpe"
+              ["email"]=>
+              string(25) "paula@cvelectronics.co.uk"
+              ["phone"]=>
+              string(11) "01246925500"
+              ["active"]=>
+              bool(true)
+              ["username"]=>
+              string(25) "paula@cvelectronics.co.uk"
+              ["identifier"]=>
+              string(0) ""
+              ["defaultLocation"]=>
+              object(stdClass)#73 (1) {
+                ["href"]=>
+                string(52) "https://cvelectronics.fixably.com/api/v3/locations/1"
+              }
+              ["defaultStore"]=>
+              NULL
+              ["roles"]=>
+              object(stdClass)#74 (1) {
+                ["href"]=>
+                string(61) "https://cvelectronics.fixably.com/api/v3/customers/4141/roles"
+              }
+            }
+          }
+          [5]=>
+          object(stdClass)#75 (9) {
+            ["href"]=>
+            string(69) "https://cvelectronics.fixably.com/api/v3/orders/20029559/notes/287704"
+            ["id"]=>
+            int(287704)
+            ["type"]=>
+            string(5) "OTHER"
+            ["title"]=>
+            string(0) ""
+            ["text"]=>
+            string(58) "REPAIR £595.00 + VAT
+REPLACEMENT CONNECTOR £85.00 + VAT"
+            ["visibility"]=>
+            string(6) "HIDDEN"
+            ["report"]=>
+            bool(false)
+            ["createdAt"]=>
+            string(25) "2026-06-19T07:08:02+00:00"
+            ["createdBy"]=>
+            object(stdClass)#76 (12) {
+              ["href"]=>
+              string(51) "https://cvelectronics.fixably.com/api/v3/users/4141"
+              ["id"]=>
+              int(4141)
+              ["firstName"]=>
+              string(5) "Paula"
+              ["lastName"]=>
+              string(10) "Gelsthorpe"
+              ["email"]=>
+              string(25) "paula@cvelectronics.co.uk"
+              ["phone"]=>
+              string(11) "01246925500"
+              ["active"]=>
+              bool(true)
+              ["username"]=>
+              string(25) "paula@cvelectronics.co.uk"
+              ["identifier"]=>
+              string(0) ""
+              ["defaultLocation"]=>
+              object(stdClass)#77 (1) {
+                ["href"]=>
+                string(52) "https://cvelectronics.fixably.com/api/v3/locations/1"
+              }
+              ["defaultStore"]=>
+              NULL
+              ["roles"]=>
+              object(stdClass)#78 (1) {
+                ["href"]=>
+                string(61) "https://cvelectronics.fixably.com/api/v3/customers/4141/roles"
+              }
+            }
+          }
+          [6]=>
+          object(stdClass)#79 (9) {
+            ["href"]=>
+            string(69) "https://cvelectronics.fixably.com/api/v3/orders/20029559/notes/287722"
+            ["id"]=>
+            int(287722)
+            ["type"]=>
+            string(5) "OTHER"
+            ["title"]=>
+            string(0) ""
+            ["text"]=>
+            string(53) "Customer has given go ahead for repair and connectors"
+            ["visibility"]=>
+            string(6) "HIDDEN"
+            ["report"]=>
+            bool(false)
+            ["createdAt"]=>
+            string(25) "2026-06-19T07:51:43+00:00"
+            ["createdBy"]=>
+            object(stdClass)#80 (12) {
+              ["href"]=>
+              string(51) "https://cvelectronics.fixably.com/api/v3/users/6910"
+              ["id"]=>
+              int(6910)
+              ["firstName"]=>
+              string(4) "Mark"
+              ["lastName"]=>
+              string(4) "Bush"
+              ["email"]=>
+              string(24) "mark@cvelectronics.co.uk"
+              ["phone"]=>
+              string(11) "01246925500"
+              ["active"]=>
+              bool(true)
+              ["username"]=>
+              string(24) "mark@cvelectronics.co.uk"
+              ["identifier"]=>
+              string(0) ""
+              ["defaultLocation"]=>
+              object(stdClass)#81 (1) {
+                ["href"]=>
+                string(52) "https://cvelectronics.fixably.com/api/v3/locations/1"
+              }
+              ["defaultStore"]=>
+              NULL
+              ["roles"]=>
+              object(stdClass)#82 (1) {
+                ["href"]=>
+                string(61) "https://cvelectronics.fixably.com/api/v3/customers/6910/roles"
+              }
+            }
+          }
+          [7]=>
+          object(stdClass)#83 (9) {
+            ["href"]=>
+            string(69) "https://cvelectronics.fixably.com/api/v3/orders/20029559/notes/289329"
+            ["id"]=>
+            int(289329)
+            ["type"]=>
+            string(5) "OTHER"
+            ["title"]=>
+            string(0) ""
+            ["text"]=>
+            string(247) "Unit failed several times, did get it going but has failed stress testing.  We do have a work 1877245 in core that would require reprogramming upon refit back to vehicle.
+
+Please advise ASAP for possible shipment today as it will require sealing"
+            ["visibility"]=>
+            string(6) "HIDDEN"
+            ["report"]=>
+            bool(false)
+            ["createdAt"]=>
+            string(25) "2026-06-26T13:31:29+00:00"
+            ["createdBy"]=>
+            object(stdClass)#84 (12) {
+              ["href"]=>
+              string(51) "https://cvelectronics.fixably.com/api/v3/users/5086"
+              ["id"]=>
+              int(5086)
+              ["firstName"]=>
+              string(5) "Nigel"
+              ["lastName"]=>
+              string(6) "Harris"
+              ["email"]=>
+              string(25) "nigel@cvelectronics.co.uk"
+              ["phone"]=>
+              string(11) "01246925500"
+              ["active"]=>
+              bool(true)
+              ["username"]=>
+              string(25) "nigel@cvelectronics.co.uk"
+              ["identifier"]=>
+              string(0) ""
+              ["defaultLocation"]=>
+              object(stdClass)#85 (1) {
+                ["href"]=>
+                string(52) "https://cvelectronics.fixably.com/api/v3/locations/1"
+              }
+              ["defaultStore"]=>
+              NULL
+              ["roles"]=>
+              object(stdClass)#86 (1) {
+                ["href"]=>
+                string(61) "https://cvelectronics.fixably.com/api/v3/customers/5086/roles"
+              }
+            }
+          }
+          [8]=>
+          object(stdClass)#87 (9) {
+            ["href"]=>
+            string(69) "https://cvelectronics.fixably.com/api/v3/orders/20029559/notes/289336"
+            ["id"]=>
+            int(289336)
+            ["type"]=>
+            string(5) "OTHER"
+            ["title"]=>
+            string(0) ""
+            ["text"]=>
+            string(73) "said he hasn't asked for any extra engine mounts so took that off invoice"
+            ["visibility"]=>
+            string(6) "HIDDEN"
+            ["report"]=>
+            bool(false)
+            ["createdAt"]=>
+            string(25) "2026-06-26T13:42:46+00:00"
+            ["createdBy"]=>
+            object(stdClass)#88 (12) {
+              ["href"]=>
+              string(51) "https://cvelectronics.fixably.com/api/v3/users/2715"
+              ["id"]=>
+              int(2715)
+              ["firstName"]=>
+              string(8) "Stefania"
+              ["lastName"]=>
+              string(5) "Bleja"
+              ["email"]=>
+              string(24) "stef@cvelectronics.co.uk"
+              ["phone"]=>
+              string(11) "01246925500"
+              ["active"]=>
+              bool(true)
+              ["username"]=>
+              string(24) "stef@cvelectronics.co.uk"
+              ["identifier"]=>
+              string(0) ""
+              ["defaultLocation"]=>
+              object(stdClass)#89 (1) {
+                ["href"]=>
+                string(52) "https://cvelectronics.fixably.com/api/v3/locations/1"
+              }
+              ["defaultStore"]=>
+              NULL
+              ["roles"]=>
+              object(stdClass)#90 (1) {
+                ["href"]=>
+                string(61) "https://cvelectronics.fixably.com/api/v3/customers/2715/roles"
+              }
+            }
+          }
+          [9]=>
+          object(stdClass)#91 (9) {
+            ["href"]=>
+            string(69) "https://cvelectronics.fixably.com/api/v3/orders/20029559/notes/289340"
+            ["id"]=>
+            int(289340)
+            ["type"]=>
+            string(5) "OTHER"
+            ["title"]=>
+            string(0) ""
+            ["text"]=>
+            string(98) "Quoted £925 + VAT for replacement unit and told them it required reprogramming -awaiting customer"
+            ["visibility"]=>
+            string(6) "HIDDEN"
+            ["report"]=>
+            bool(false)
+            ["createdAt"]=>
+            string(25) "2026-06-26T13:43:20+00:00"
+            ["createdBy"]=>
+            object(stdClass)#92 (12) {
+              ["href"]=>
+              string(51) "https://cvelectronics.fixably.com/api/v3/users/2715"
+              ["id"]=>
+              int(2715)
+              ["firstName"]=>
+              string(8) "Stefania"
+              ["lastName"]=>
+              string(5) "Bleja"
+              ["email"]=>
+              string(24) "stef@cvelectronics.co.uk"
+              ["phone"]=>
+              string(11) "01246925500"
+              ["active"]=>
+              bool(true)
+              ["username"]=>
+              string(24) "stef@cvelectronics.co.uk"
+              ["identifier"]=>
+              string(0) ""
+              ["defaultLocation"]=>
+              object(stdClass)#93 (1) {
+                ["href"]=>
+                string(52) "https://cvelectronics.fixably.com/api/v3/locations/1"
+              }
+              ["defaultStore"]=>
+              NULL
+              ["roles"]=>
+              object(stdClass)#94 (1) {
+                ["href"]=>
+                string(61) "https://cvelectronics.fixably.com/api/v3/customers/2715/roles"
+              }
+            }
+          }
+          [10]=>
+          object(stdClass)#95 (9) {
+            ["href"]=>
+            string(69) "https://cvelectronics.fixably.com/api/v3/orders/20029559/notes/289615"
+            ["id"]=>
+            int(289615)
+            ["type"]=>
+            string(5) "EMAIL"
+            ["title"]=>
+            string(36) "Email sent to jbplantdevon@gmail.com"
+            ["text"]=>
+            string(1468) "Good Afternoon
+
+Did you make a decision of the replacement Daf ECU ?
+
+CV Electronics Ltd (the seller) accepts no liability for any delay, loss or damage to your property in transit to the seller, by using our free collection service, you are acknowledging the liability for any loss or damage to your property in transit is (yours) the buyers.
+
+https://www.facebook.com/cvelectronicsltd
+
+| T  01246 925500 | E  dave@cvelectronics.co.uk | W  www.cvelectronics.co.uk
+FB facebook.com/cvelectronicsltd |
+
+CV Electronics Ltd
+Unit 1 McGregors Way
+Turnoaks Business Park
+Chesterfield
+S40 2WB
+
+Company No. 12471495 VAT No.345 8092 83
+This email and any attachments to it may be confidential and are intended solely for the use of the individual to whom it is addressed. Any views or opinions expressed are solely those of the author and do not necessarily represent those of Commercial Vehicle Electronics Ltd. You can see our full T & C's here If you are not the intended recipient of this email, you must neither take any action based upon its contents, nor copy or show it to anyone. Please contact the sender if you believe you have received this email in error.
+
+[You can see our full T & C's here](https://cvelectronics.co.uk/terms-and-conditions)
+
+If you are not the intended recipient of this email, you must neither take any action based upon its contents, nor copy or show it to anyone. Please contact the sender if you believe you have received this email in error."
+            ["visibility"]=>
+            string(7) "VISIBLE"
+            ["report"]=>
+            bool(false)
+            ["createdAt"]=>
+            string(25) "2026-06-29T14:13:46+00:00"
+            ["createdBy"]=>
+            object(stdClass)#96 (12) {
+              ["href"]=>
+              string(51) "https://cvelectronics.fixably.com/api/v3/users/2490"
+              ["id"]=>
+              int(2490)
+              ["firstName"]=>
+              string(8) "Michelle"
+              ["lastName"]=>
+              string(5) "Bates"
+              ["email"]=>
+              string(28) "michelle@cvelectronics.co.uk"
+              ["phone"]=>
+              string(11) "01246925500"
+              ["active"]=>
+              bool(true)
+              ["username"]=>
+              string(28) "michelle@cvelectronics.co.uk"
+              ["identifier"]=>
+              string(0) ""
+              ["defaultLocation"]=>
+              object(stdClass)#97 (1) {
+                ["href"]=>
+                string(52) "https://cvelectronics.fixably.com/api/v3/locations/1"
+              }
+              ["defaultStore"]=>
+              NULL
+              ["roles"]=>
+              object(stdClass)#98 (1) {
+                ["href"]=>
+                string(61) "https://cvelectronics.fixably.com/api/v3/customers/2490/roles"
+              }
+            }
+          }
+          [11]=>
+          object(stdClass)#99 (9) {
+            ["href"]=>
+            string(69) "https://cvelectronics.fixably.com/api/v3/orders/20029559/notes/289616"
+            ["id"]=>
+            int(289616)
+            ["type"]=>
+            string(3) "SMS"
+            ["title"]=>
+            string(44) "Text message sent to JB Plant & Sweeper Hire"
+            ["text"]=>
+            string(93) "Good Afternoon
+
+Did you make a decision of the replacement Daf ECU ?
+
+Regards, CV ELECTRONICS"
+            ["visibility"]=>
+            string(7) "VISIBLE"
+            ["report"]=>
+            bool(false)
+            ["createdAt"]=>
+            string(25) "2026-06-29T14:14:00+00:00"
+            ["createdBy"]=>
+            object(stdClass)#100 (12) {
+              ["href"]=>
+              string(51) "https://cvelectronics.fixably.com/api/v3/users/2490"
+              ["id"]=>
+              int(2490)
+              ["firstName"]=>
+              string(8) "Michelle"
+              ["lastName"]=>
+              string(5) "Bates"
+              ["email"]=>
+              string(28) "michelle@cvelectronics.co.uk"
+              ["phone"]=>
+              string(11) "01246925500"
+              ["active"]=>
+              bool(true)
+              ["username"]=>
+              string(28) "michelle@cvelectronics.co.uk"
+              ["identifier"]=>
+              string(0) ""
+              ["defaultLocation"]=>
+              object(stdClass)#101 (1) {
+                ["href"]=>
+                string(52) "https://cvelectronics.fixably.com/api/v3/locations/1"
+              }
+              ["defaultStore"]=>
+              NULL
+              ["roles"]=>
+              object(stdClass)#102 (1) {
+                ["href"]=>
+                string(61) "https://cvelectronics.fixably.com/api/v3/customers/2490/roles"
+              }
+            }
+          }
+          [12]=>
+          object(stdClass)#103 (9) {
+            ["href"]=>
+            string(69) "https://cvelectronics.fixably.com/api/v3/orders/20029559/notes/289617"
+            ["id"]=>
+            int(289617)
+            ["type"]=>
+            string(5) "OTHER"
+            ["title"]=>
+            string(0) ""
+            ["text"]=>
+            string(51) "@[Tazmin Steward](3955)  no answer emailed them too"
+            ["visibility"]=>
+            string(6) "HIDDEN"
+            ["report"]=>
+            bool(false)
+            ["createdAt"]=>
+            string(25) "2026-06-29T14:14:45+00:00"
+            ["createdBy"]=>
+            object(stdClass)#104 (12) {
+              ["href"]=>
+              string(51) "https://cvelectronics.fixably.com/api/v3/users/2490"
+              ["id"]=>
+              int(2490)
+              ["firstName"]=>
+              string(8) "Michelle"
+              ["lastName"]=>
+              string(5) "Bates"
+              ["email"]=>
+              string(28) "michelle@cvelectronics.co.uk"
+              ["phone"]=>
+              string(11) "01246925500"
+              ["active"]=>
+              bool(true)
+              ["username"]=>
+              string(28) "michelle@cvelectronics.co.uk"
+              ["identifier"]=>
+              string(0) ""
+              ["defaultLocation"]=>
+              object(stdClass)#105 (1) {
+                ["href"]=>
+                string(52) "https://cvelectronics.fixably.com/api/v3/locations/1"
+              }
+              ["defaultStore"]=>
+              NULL
+              ["roles"]=>
+              object(stdClass)#106 (1) {
+                ["href"]=>
+                string(61) "https://cvelectronics.fixably.com/api/v3/customers/2490/roles"
+              }
+            }
+          }
+          [13]=>
+          object(stdClass)#107 (9) {
+            ["href"]=>
+            string(69) "https://cvelectronics.fixably.com/api/v3/orders/20029559/notes/290011"
+            ["id"]=>
+            int(290011)
+            ["type"]=>
+            string(5) "OTHER"
+            ["title"]=>
+            string(0) ""
+            ["text"]=>
+            string(128) "**left John a voicemail to call us back to authorise repair as we have had no joy contacting him & it is holding the repair up**"
+            ["visibility"]=>
+            string(6) "HIDDEN"
+            ["report"]=>
+            bool(false)
+            ["createdAt"]=>
+            string(25) "2026-07-01T07:26:05+00:00"
+            ["createdBy"]=>
+            object(stdClass)#108 (12) {
+              ["href"]=>
+              string(51) "https://cvelectronics.fixably.com/api/v3/users/4141"
+              ["id"]=>
+              int(4141)
+              ["firstName"]=>
+              string(5) "Paula"
+              ["lastName"]=>
+              string(10) "Gelsthorpe"
+              ["email"]=>
+              string(25) "paula@cvelectronics.co.uk"
+              ["phone"]=>
+              string(11) "01246925500"
+              ["active"]=>
+              bool(true)
+              ["username"]=>
+              string(25) "paula@cvelectronics.co.uk"
+              ["identifier"]=>
+              string(0) ""
+              ["defaultLocation"]=>
+              object(stdClass)#109 (1) {
+                ["href"]=>
+                string(52) "https://cvelectronics.fixably.com/api/v3/locations/1"
+              }
+              ["defaultStore"]=>
+              NULL
+              ["roles"]=>
+              object(stdClass)#110 (1) {
+                ["href"]=>
+                string(61) "https://cvelectronics.fixably.com/api/v3/customers/4141/roles"
+              }
+            }
+          }
+          [14]=>
+          object(stdClass)#111 (9) {
+            ["href"]=>
+            string(69) "https://cvelectronics.fixably.com/api/v3/orders/20029559/notes/290012"
+            ["id"]=>
+            int(290012)
+            ["type"]=>
+            string(3) "SMS"
+            ["title"]=>
+            string(44) "Text message sent to JB Plant & Sweeper Hire"
+            ["text"]=>
+            string(146) "Hi John
+
+I have tried calling you & left you a voicemail regarding the repair of your ECU
+
+Can you confirm if you would like to proceed
+
+Thank you"
+            ["visibility"]=>
+            string(7) "VISIBLE"
+            ["report"]=>
+            bool(false)
+            ["createdAt"]=>
+            string(25) "2026-07-01T07:27:19+00:00"
+            ["createdBy"]=>
+            object(stdClass)#112 (12) {
+              ["href"]=>
+              string(51) "https://cvelectronics.fixably.com/api/v3/users/4141"
+              ["id"]=>
+              int(4141)
+              ["firstName"]=>
+              string(5) "Paula"
+              ["lastName"]=>
+              string(10) "Gelsthorpe"
+              ["email"]=>
+              string(25) "paula@cvelectronics.co.uk"
+              ["phone"]=>
+              string(11) "01246925500"
+              ["active"]=>
+              bool(true)
+              ["username"]=>
+              string(25) "paula@cvelectronics.co.uk"
+              ["identifier"]=>
+              string(0) ""
+              ["defaultLocation"]=>
+              object(stdClass)#113 (1) {
+                ["href"]=>
+                string(52) "https://cvelectronics.fixably.com/api/v3/locations/1"
+              }
+              ["defaultStore"]=>
+              NULL
+              ["roles"]=>
+              object(stdClass)#114 (1) {
+                ["href"]=>
+                string(61) "https://cvelectronics.fixably.com/api/v3/customers/4141/roles"
+              }
+            }
+          }
+          [15]=>
+          object(stdClass)#115 (9) {
+            ["href"]=>
+            string(69) "https://cvelectronics.fixably.com/api/v3/orders/20029559/notes/290772"
+            ["id"]=>
+            int(290772)
+            ["type"]=>
+            string(5) "EMAIL"
+            ["title"]=>
+            string(36) "Email sent to jbplantdevon@gmail.com"
+            ["text"]=>
+            string(1636) "Hi John,
+
+We’ve quoted £925 + VAT for the replacement unit. Please note that the unit will also require reprogramming as part of the replacement process.
+
+We’re currently awaiting your confirmation on how you would like to proceed.
+
+CV Electronics Ltd (the seller) accepts no liability for any delay, loss or damage to your property in transit to the seller, by using our free collection service, you are acknowledging the liability for any loss or damage to your property in transit is (yours) the buyers.
+
+https://www.facebook.com/cvelectronicsltd
+
+| T  01246 925500 | E  dave@cvelectronics.co.uk | W  www.cvelectronics.co.uk
+FB facebook.com/cvelectronicsltd |
+
+CV Electronics Ltd
+Unit 1 McGregors Way
+Turnoaks Business Park
+Chesterfield
+S40 2WB
+
+Company No. 12471495 VAT No.345 8092 83
+This email and any attachments to it may be confidential and are intended solely for the use of the individual to whom it is addressed. Any views or opinions expressed are solely those of the author and do not necessarily represent those of Commercial Vehicle Electronics Ltd. You can see our full T & C's here If you are not the intended recipient of this email, you must neither take any action based upon its contents, nor copy or show it to anyone. Please contact the sender if you believe you have received this email in error.
+
+[You can see our full T & C's here](https://cvelectronics.co.uk/terms-and-conditions)
+
+If you are not the intended recipient of this email, you must neither take any action based upon its contents, nor copy or show it to anyone. Please contact the sender if you believe you have received this email in error."
+            ["visibility"]=>
+            string(7) "VISIBLE"
+            ["report"]=>
+            bool(false)
+            ["createdAt"]=>
+            string(25) "2026-07-03T08:59:16+00:00"
+            ["createdBy"]=>
+            object(stdClass)#116 (12) {
+              ["href"]=>
+              string(51) "https://cvelectronics.fixably.com/api/v3/users/4141"
+              ["id"]=>
+              int(4141)
+              ["firstName"]=>
+              string(5) "Paula"
+              ["lastName"]=>
+              string(10) "Gelsthorpe"
+              ["email"]=>
+              string(25) "paula@cvelectronics.co.uk"
+              ["phone"]=>
+              string(11) "01246925500"
+              ["active"]=>
+              bool(true)
+              ["username"]=>
+              string(25) "paula@cvelectronics.co.uk"
+              ["identifier"]=>
+              string(0) ""
+              ["defaultLocation"]=>
+              object(stdClass)#117 (1) {
+                ["href"]=>
+                string(52) "https://cvelectronics.fixably.com/api/v3/locations/1"
+              }
+              ["defaultStore"]=>
+              NULL
+              ["roles"]=>
+              object(stdClass)#118 (1) {
+                ["href"]=>
+                string(61) "https://cvelectronics.fixably.com/api/v3/customers/4141/roles"
+              }
+            }
+          }
+          [16]=>
+          object(stdClass)#119 (9) {
+            ["href"]=>
+            string(69) "https://cvelectronics.fixably.com/api/v3/orders/20029559/notes/290773"
+            ["id"]=>
+            int(290773)
+            ["type"]=>
+            string(3) "SMS"
+            ["title"]=>
+            string(44) "Text message sent to JB Plant & Sweeper Hire"
+            ["text"]=>
+            string(236) "Hi John,
+
+We’ve quoted £925 + VAT for the replacement unit. Please note that the unit will also require reprogramming as part of the replacement process.
+
+We’re currently awaiting your confirmation on how you would like to proceed."
+            ["visibility"]=>
+            string(7) "VISIBLE"
+            ["report"]=>
+            bool(false)
+            ["createdAt"]=>
+            string(25) "2026-07-03T08:59:53+00:00"
+            ["createdBy"]=>
+            object(stdClass)#120 (12) {
+              ["href"]=>
+              string(51) "https://cvelectronics.fixably.com/api/v3/users/4141"
+              ["id"]=>
+              int(4141)
+              ["firstName"]=>
+              string(5) "Paula"
+              ["lastName"]=>
+              string(10) "Gelsthorpe"
+              ["email"]=>
+              string(25) "paula@cvelectronics.co.uk"
+              ["phone"]=>
+              string(11) "01246925500"
+              ["active"]=>
+              bool(true)
+              ["username"]=>
+              string(25) "paula@cvelectronics.co.uk"
+              ["identifier"]=>
+              string(0) ""
+              ["defaultLocation"]=>
+              object(stdClass)#121 (1) {
+                ["href"]=>
+                string(52) "https://cvelectronics.fixably.com/api/v3/locations/1"
+              }
+              ["defaultStore"]=>
+              NULL
+              ["roles"]=>
+              object(stdClass)#122 (1) {
+                ["href"]=>
+                string(61) "https://cvelectronics.fixably.com/api/v3/customers/4141/roles"
+              }
+            }
+          }
+          [17]=>
+          object(stdClass)#123 (9) {
+            ["href"]=>
+            string(69) "https://cvelectronics.fixably.com/api/v3/orders/20029559/notes/291177"
+            ["id"]=>
+            int(291177)
+            ["type"]=>
+            string(5) "OTHER"
+            ["title"]=>
+            string(0) ""
+            ["text"]=>
+            string(17) "Emailed from mine"
+            ["visibility"]=>
+            string(6) "HIDDEN"
+            ["report"]=>
+            bool(false)
+            ["createdAt"]=>
+            string(25) "2026-07-06T10:25:22+00:00"
+            ["createdBy"]=>
+            object(stdClass)#124 (12) {
+              ["href"]=>
+              string(51) "https://cvelectronics.fixably.com/api/v3/users/4141"
+              ["id"]=>
+              int(4141)
+              ["firstName"]=>
+              string(5) "Paula"
+              ["lastName"]=>
+              string(10) "Gelsthorpe"
+              ["email"]=>
+              string(25) "paula@cvelectronics.co.uk"
+              ["phone"]=>
+              string(11) "01246925500"
+              ["active"]=>
+              bool(true)
+              ["username"]=>
+              string(25) "paula@cvelectronics.co.uk"
+              ["identifier"]=>
+              string(0) ""
+              ["defaultLocation"]=>
+              object(stdClass)#125 (1) {
+                ["href"]=>
+                string(52) "https://cvelectronics.fixably.com/api/v3/locations/1"
+              }
+              ["defaultStore"]=>
+              NULL
+              ["roles"]=>
+              object(stdClass)#126 (1) {
+                ["href"]=>
+                string(61) "https://cvelectronics.fixably.com/api/v3/customers/4141/roles"
+              }
+            }
+          }
+          [18]=>
+          object(stdClass)#127 (9) {
+            ["href"]=>
+            string(69) "https://cvelectronics.fixably.com/api/v3/orders/20029559/notes/291730"
+            ["id"]=>
+            int(291730)
+            ["type"]=>
+            string(5) "OTHER"
+            ["title"]=>
+            string(0) ""
+            ["text"]=>
+            string(33) "Tried to ring to chase, no answer"
+            ["visibility"]=>
+            string(6) "HIDDEN"
+            ["report"]=>
+            bool(false)
+            ["createdAt"]=>
+            string(25) "2026-07-08T10:09:14+00:00"
+            ["createdBy"]=>
+            object(stdClass)#128 (12) {
+              ["href"]=>
+              string(51) "https://cvelectronics.fixably.com/api/v3/users/2715"
+              ["id"]=>
+              int(2715)
+              ["firstName"]=>
+              string(8) "Stefania"
+              ["lastName"]=>
+              string(5) "Bleja"
+              ["email"]=>
+              string(24) "stef@cvelectronics.co.uk"
+              ["phone"]=>
+              string(11) "01246925500"
+              ["active"]=>
+              bool(true)
+              ["username"]=>
+              string(24) "stef@cvelectronics.co.uk"
+              ["identifier"]=>
+              string(0) ""
+              ["defaultLocation"]=>
+              object(stdClass)#129 (1) {
+                ["href"]=>
+                string(52) "https://cvelectronics.fixably.com/api/v3/locations/1"
+              }
+              ["defaultStore"]=>
+              NULL
+              ["roles"]=>
+              object(stdClass)#130 (1) {
+                ["href"]=>
+                string(61) "https://cvelectronics.fixably.com/api/v3/customers/2715/roles"
+              }
+            }
+          }
+          [19]=>
+          object(stdClass)#131 (9) {
+            ["href"]=>
+            string(69) "https://cvelectronics.fixably.com/api/v3/orders/20029559/notes/291806"
+            ["id"]=>
+            int(291806)
+            ["type"]=>
+            string(9) "DIAGNOSIS"
+            ["title"]=>
+            string(0) ""
+            ["text"]=>
+            string(1) "."
+            ["visibility"]=>
+            string(7) "DELETED"
+            ["report"]=>
+            bool(false)
+            ["createdAt"]=>
+            string(25) "2026-07-08T12:31:55+00:00"
+            ["createdBy"]=>
+            object(stdClass)#132 (12) {
+              ["href"]=>
+              string(51) "https://cvelectronics.fixably.com/api/v3/users/1002"
+              ["id"]=>
+              int(1002)
+              ["firstName"]=>
+              string(5) "David"
+              ["lastName"]=>
+              string(7) "Vickery"
+              ["email"]=>
+              string(24) "dave@cvelectronics.co.uk"
+              ["phone"]=>
+              string(11) "01246925500"
+              ["active"]=>
+              bool(true)
+              ["username"]=>
+              string(24) "dave@cvelectronics.co.uk"
+              ["identifier"]=>
+              string(0) ""
+              ["defaultLocation"]=>
+              object(stdClass)#133 (1) {
+                ["href"]=>
+                string(52) "https://cvelectronics.fixably.com/api/v3/locations/1"
+              }
+              ["defaultStore"]=>
+              NULL
+              ["roles"]=>
+              object(stdClass)#134 (1) {
+                ["href"]=>
+                string(61) "https://cvelectronics.fixably.com/api/v3/customers/1002/roles"
+              }
+            }
+          }
+          [20]=>
+          object(stdClass)#135 (9) {
+            ["href"]=>
+            string(69) "https://cvelectronics.fixably.com/api/v3/orders/20029559/notes/292256"
+            ["id"]=>
+            int(292256)
+            ["type"]=>
+            string(5) "OTHER"
+            ["title"]=>
+            string(0) ""
+            ["text"]=>
+            string(120) "No answer - left voicemail if they can call us back regarding their unit.   Tone of ring sound as if they are abroad atm"
+            ["visibility"]=>
+            string(6) "HIDDEN"
+            ["report"]=>
+            bool(false)
+            ["createdAt"]=>
+            string(25) "2026-07-10T08:04:18+00:00"
+            ["createdBy"]=>
+            object(stdClass)#136 (12) {
+              ["href"]=>
+              string(51) "https://cvelectronics.fixably.com/api/v3/users/6910"
+              ["id"]=>
+              int(6910)
+              ["firstName"]=>
+              string(4) "Mark"
+              ["lastName"]=>
+              string(4) "Bush"
+              ["email"]=>
+              string(24) "mark@cvelectronics.co.uk"
+              ["phone"]=>
+              string(11) "01246925500"
+              ["active"]=>
+              bool(true)
+              ["username"]=>
+              string(24) "mark@cvelectronics.co.uk"
+              ["identifier"]=>
+              string(0) ""
+              ["defaultLocation"]=>
+              object(stdClass)#137 (1) {
+                ["href"]=>
+                string(52) "https://cvelectronics.fixably.com/api/v3/locations/1"
+              }
+              ["defaultStore"]=>
+              NULL
+              ["roles"]=>
+              object(stdClass)#138 (1) {
+                ["href"]=>
+                string(61) "https://cvelectronics.fixably.com/api/v3/customers/6910/roles"
+              }
+            }
+          }
+          [21]=>
+          object(stdClass)#139 (9) {
+            ["href"]=>
+            string(69) "https://cvelectronics.fixably.com/api/v3/orders/20029559/notes/292776"
+            ["id"]=>
+            int(292776)
+            ["type"]=>
+            string(3) "SMS"
+            ["title"]=>
+            string(44) "Text message sent to JB Plant & Sweeper Hire"
+            ["text"]=>
+            string(290) "Hi John,
+
+We’ve quoted £925 + VAT for the replacement unit. Please note that the unit will also require reprogramming as part of the replacement process.
+
+We’re currently awaiting your confirmation on how you would like to proceed.
+
+Alternatively we can return your unit
+
+Please advise"
+            ["visibility"]=>
+            string(7) "VISIBLE"
+            ["report"]=>
+            bool(false)
+            ["createdAt"]=>
+            string(25) "2026-07-14T07:46:25+00:00"
+            ["createdBy"]=>
+            object(stdClass)#140 (12) {
+              ["href"]=>
+              string(51) "https://cvelectronics.fixably.com/api/v3/users/4141"
+              ["id"]=>
+              int(4141)
+              ["firstName"]=>
+              string(5) "Paula"
+              ["lastName"]=>
+              string(10) "Gelsthorpe"
+              ["email"]=>
+              string(25) "paula@cvelectronics.co.uk"
+              ["phone"]=>
+              string(11) "01246925500"
+              ["active"]=>
+              bool(true)
+              ["username"]=>
+              string(25) "paula@cvelectronics.co.uk"
+              ["identifier"]=>
+              string(0) ""
+              ["defaultLocation"]=>
+              object(stdClass)#141 (1) {
+                ["href"]=>
+                string(52) "https://cvelectronics.fixably.com/api/v3/locations/1"
+              }
+              ["defaultStore"]=>
+              NULL
+              ["roles"]=>
+              object(stdClass)#142 (1) {
+                ["href"]=>
+                string(61) "https://cvelectronics.fixably.com/api/v3/customers/4141/roles"
+              }
+            }
+          }
+          [22]=>
+          object(stdClass)#143 (9) {
+            ["href"]=>
+            string(69) "https://cvelectronics.fixably.com/api/v3/orders/20029559/notes/292778"
+            ["id"]=>
+            int(292778)
+            ["type"]=>
+            string(5) "OTHER"
+            ["title"]=>
+            string(0) ""
+            ["text"]=>
+            string(17) "Emailed from mine"
+            ["visibility"]=>
+            string(6) "HIDDEN"
+            ["report"]=>
+            bool(false)
+            ["createdAt"]=>
+            string(25) "2026-07-14T07:46:53+00:00"
+            ["createdBy"]=>
+            object(stdClass)#144 (12) {
+              ["href"]=>
+              string(51) "https://cvelectronics.fixably.com/api/v3/users/4141"
+              ["id"]=>
+              int(4141)
+              ["firstName"]=>
+              string(5) "Paula"
+              ["lastName"]=>
+              string(10) "Gelsthorpe"
+              ["email"]=>
+              string(25) "paula@cvelectronics.co.uk"
+              ["phone"]=>
+              string(11) "01246925500"
+              ["active"]=>
+              bool(true)
+              ["username"]=>
+              string(25) "paula@cvelectronics.co.uk"
+              ["identifier"]=>
+              string(0) ""
+              ["defaultLocation"]=>
+              object(stdClass)#145 (1) {
+                ["href"]=>
+                string(52) "https://cvelectronics.fixably.com/api/v3/locations/1"
+              }
+              ["defaultStore"]=>
+              NULL
+              ["roles"]=>
+              object(stdClass)#146 (1) {
+                ["href"]=>
+                string(61) "https://cvelectronics.fixably.com/api/v3/customers/4141/roles"
+              }
+            }
+          }
+          [23]=>
+          object(stdClass)#147 (9) {
+            ["href"]=>
+            string(69) "https://cvelectronics.fixably.com/api/v3/orders/20029559/notes/293104"
+            ["id"]=>
+            int(293104)
+            ["type"]=>
+            string(5) "EMAIL"
+            ["title"]=>
+            string(36) "Email sent to jbplantdevon@gmail.com"
+            ["text"]=>
+            string(1594) "Hi John,
+
+Did you make a decision of the replacement Daf ECU ?
+
+- Quoted £925 + VAT for replacement unit requires reprogramming
+
+Please advise if you would like to go ahead or return your unit?
+
+CV Electronics Ltd (the seller) accepts no liability for any delay, loss or damage to your property in transit to the seller, by using our free collection service, you are acknowledging the liability for any loss or damage to your property in transit is (yours) the buyers.
+
+https://www.facebook.com/cvelectronicsltd
+
+| T  01246 925500 | E  dave@cvelectronics.co.uk | W  www.cvelectronics.co.uk
+FB facebook.com/cvelectronicsltd |
+
+CV Electronics Ltd
+Unit 1 McGregors Way
+Turnoaks Business Park
+Chesterfield
+S40 2WB
+
+Company No. 12471495 VAT No.345 8092 83
+This email and any attachments to it may be confidential and are intended solely for the use of the individual to whom it is addressed. Any views or opinions expressed are solely those of the author and do not necessarily represent those of Commercial Vehicle Electronics Ltd. You can see our full T & C's here If you are not the intended recipient of this email, you must neither take any action based upon its contents, nor copy or show it to anyone. Please contact the sender if you believe you have received this email in error.
+
+[You can see our full T & C's here](https://cvelectronics.co.uk/terms-and-conditions)
+
+If you are not the intended recipient of this email, you must neither take any action based upon its contents, nor copy or show it to anyone. Please contact the sender if you believe you have received this email in error."
+            ["visibility"]=>
+            string(7) "VISIBLE"
+            ["report"]=>
+            bool(false)
+            ["createdAt"]=>
+            string(25) "2026-07-15T08:35:03+00:00"
+            ["createdBy"]=>
+            object(stdClass)#148 (12) {
+              ["href"]=>
+              string(51) "https://cvelectronics.fixably.com/api/v3/users/4141"
+              ["id"]=>
+              int(4141)
+              ["firstName"]=>
+              string(5) "Paula"
+              ["lastName"]=>
+              string(10) "Gelsthorpe"
+              ["email"]=>
+              string(25) "paula@cvelectronics.co.uk"
+              ["phone"]=>
+              string(11) "01246925500"
+              ["active"]=>
+              bool(true)
+              ["username"]=>
+              string(25) "paula@cvelectronics.co.uk"
+              ["identifier"]=>
+              string(0) ""
+              ["defaultLocation"]=>
+              object(stdClass)#149 (1) {
+                ["href"]=>
+                string(52) "https://cvelectronics.fixably.com/api/v3/locations/1"
+              }
+              ["defaultStore"]=>
+              NULL
+              ["roles"]=>
+              object(stdClass)#150 (1) {
+                ["href"]=>
+                string(61) "https://cvelectronics.fixably.com/api/v3/customers/4141/roles"
+              }
+            }
+          }
+          [24]=>
+          object(stdClass)#151 (9) {
+            ["href"]=>
+            string(69) "https://cvelectronics.fixably.com/api/v3/orders/20029559/notes/293105"
+            ["id"]=>
+            int(293105)
+            ["type"]=>
+            string(3) "SMS"
+            ["title"]=>
+            string(44) "Text message sent to JB Plant & Sweeper Hire"
+            ["text"]=>
+            string(194) "Hi John,
+
+Did you make a decision of the replacement Daf ECU ?
+
+Quoted £925 + VAT for replacement unit   requires reprogramming
+
+Please advise if you would like to go ahead or return your unit?"
+            ["visibility"]=>
+            string(7) "VISIBLE"
+            ["report"]=>
+            bool(false)
+            ["createdAt"]=>
+            string(25) "2026-07-15T08:35:12+00:00"
+            ["createdBy"]=>
+            object(stdClass)#152 (12) {
+              ["href"]=>
+              string(51) "https://cvelectronics.fixably.com/api/v3/users/4141"
+              ["id"]=>
+              int(4141)
+              ["firstName"]=>
+              string(5) "Paula"
+              ["lastName"]=>
+              string(10) "Gelsthorpe"
+              ["email"]=>
+              string(25) "paula@cvelectronics.co.uk"
+              ["phone"]=>
+              string(11) "01246925500"
+              ["active"]=>
+              bool(true)
+              ["username"]=>
+              string(25) "paula@cvelectronics.co.uk"
+              ["identifier"]=>
+              string(0) ""
+              ["defaultLocation"]=>
+              object(stdClass)#153 (1) {
+                ["href"]=>
+                string(52) "https://cvelectronics.fixably.com/api/v3/locations/1"
+              }
+              ["defaultStore"]=>
+              NULL
+              ["roles"]=>
+              object(stdClass)#154 (1) {
+                ["href"]=>
+                string(61) "https://cvelectronics.fixably.com/api/v3/customers/4141/roles"
+              }
+            }
+          }
+        }
+        ["href"]=>
+        string(62) "https://cvelectronics.fixably.com/api/v3/orders/20029559/notes"
+      }
+      ["orderedBy"]=>
+      NULL
+      ["handledBy"]=>
+      NULL
+      ["reference"]=>
+      string(0) ""
+      ["internalReference"]=>
+      string(32) "Customer Dropping off 17/06/2026"
+      ["magic"]=>
+      string(32) "bd02476a70a88a5f428782d372aab1c0"
+      ["customReference"]=>
+      string(0) ""
+      ["customReference2"]=>
+      string(0) ""
+      ["serviceType"]=>
+      NULL
+      ["device"]=>
+      NULL
+      ["customer"]=>
+      object(stdClass)#155 (1) {
+        ["href"]=>
+        string(55) "https://cvelectronics.fixably.com/api/v3/customers/9358"
+      }
+      ["insuranceCompany"]=>
+      NULL
+      ["insuranceClaimNumber"]=>
+      NULL
+      ["contact"]=>
+      object(stdClass)#156 (5) {
+        ["fullName"]=>
+        string(0) ""
+        ["company"]=>
+        string(0) ""
+        ["phoneNumber"]=>
+        string(0) ""
+        ["emailAddress"]=>
+        string(0) ""
+        ["method"]=>
+        string(1) "U"
+      }
+      ["status"]=>
+      object(stdClass)#157 (10) {
+        ["href"]=>
+        string(51) "https://cvelectronics.fixably.com/api/v3/statuses/2"
+        ["id"]=>
+        int(2)
+        ["name"]=>
+        string(17) "Awaiting customer"
+        ["description"]=>
+        string(0) ""
+        ["type"]=>
+        string(28) "WAITING_FOR_FMI_DEACTIVATION"
+        ["liable"]=>
+        string(16) "SERVICE_PROVIDER"
+        ["isEnabled"]=>
+        bool(true)
+        ["isDefault"]=>
+        bool(false)
+        ["queue"]=>
+        object(stdClass)#158 (1) {
+          ["href"]=>
+          string(49) "https://cvelectronics.fixably.com/api/v3/queues/1"
+        }
+        ["custom"]=>
+        object(stdClass)#159 (1) {
+          ["description"]=>
+          string(0) ""
+        }
+      }
+      ["queue"]=>
+      object(stdClass)#160 (6) {
+        ["href"]=>
+        string(49) "https://cvelectronics.fixably.com/api/v3/queues/1"
+        ["id"]=>
+        int(1)
+        ["name"]=>
+        string(20) "Received in location"
+        ["description"]=>
+        string(20) "Received in location"
+        ["enabled"]=>
+        bool(true)
+        ["statuses"]=>
+        object(stdClass)#161 (1) {
+          ["href"]=>
+          string(58) "https://cvelectronics.fixably.com/api/v3/queues/1/statuses"
+        }
+      }
+      ["location"]=>
+      object(stdClass)#162 (1) {
+        ["href"]=>
+        string(52) "https://cvelectronics.fixably.com/api/v3/locations/1"
+      }
+      ["store"]=>
+      NULL
+      ["delivery"]=>
+      object(stdClass)#163 (1) {
+        ["href"]=>
+        string(53) "https://cvelectronics.fixably.com/api/v3/deliveries/1"
+      }
+      ["shipments"]=>
+      object(stdClass)#164 (5) {
+        ["limit"]=>
+        int(25)
+        ["offset"]=>
+        NULL
+        ["totalItems"]=>
+        int(0)
+        ["items"]=>
+        array(0) {
+        }
+        ["href"]=>
+        string(66) "https://cvelectronics.fixably.com/api/v3/orders/20029559/shipments"
+      }
+      ["lines"]=>
+      object(stdClass)#165 (5) {
+        ["limit"]=>
+        int(25)
+        ["offset"]=>
+        int(0)
+        ["totalItems"]=>
+        int(3)
+        ["items"]=>
+        array(3) {
+          [0]=>
+          object(stdClass)#166 (35) {
+            ["href"]=>
+            string(68) "https://cvelectronics.fixably.com/api/v3/orders/20029559/lines/51735"
+            ["id"]=>
+            int(51735)
+            ["code"]=>
+            string(8) "DAEC07.2"
+            ["name"]=>
+            string(42) "PACCAR ECM REPAIR Grey/Black/Grey; 1877245"
+            ["product"]=>
+            object(stdClass)#167 (39) {
+              ["href"]=>
+              string(54) "https://cvelectronics.fixably.com/api/v3/products/1236"
+              ["id"]=>
+              int(1236)
+              ["code"]=>
+              string(8) "DAEC07.2"
+              ["partNumber"]=>
+              string(8) "DAEC07.2"
+              ["ean"]=>
+              NULL
+              ["name"]=>
+              string(42) "PACCAR ECM REPAIR Grey/Black/Grey; 1877245"
+              ["description"]=>
+              string(0) ""
+              ["family"]=>
+              NULL
+              ["line"]=>
+              NULL
+              ["version"]=>
+              NULL
+              ["type"]=>
+              int(1)
+              ["typeString"]=>
+              string(7) "Product"
+              ["category"]=>
+              int(0)
+              ["categoryString"]=>
+              string(7) "General"
+              ["vat"]=>
+              string(5) "20.00"
+              ["web"]=>
+              NULL
+              ["purchaseStockPrice"]=>
+              string(4) "0.00"
+              ["purchaseExchangePrice"]=>
+              string(4) "0.00"
+              ["stockPrice"]=>
+              string(6) "595.00"
+              ["exchangePrice"]=>
+              string(4) "0.00"
+              ["manufacturer"]=>
+              string(0) ""
+              ["markup"]=>
+              string(4) "0.00"
+              ["serialized"]=>
+              bool(false)
+              ["autoGenerateSerialNumber"]=>
+              bool(false)
+              ["serialNumberPrefix"]=>
+              NULL
+              ["fixed"]=>
+              bool(false)
+              ["tags"]=>
+              string(3) "ECU"
+              ["eeeCode"]=>
+              NULL
+              ["provider"]=>
+              NULL
+              ["identifier"]=>
+              NULL
+              ["customFields"]=>
+              object(stdClass)#168 (3) {
+                ["vehicle-type"]=>
+                string(3) "DAF"
+                ["product-term"]=>
+                string(3) "ECU"
+                ["master-part"]=>
+                string(6) "DAEC07"
+              }
+              ["createdAt"]=>
+              string(25) "2024-12-30T13:41:37+00:00"
+              ["updatedAt"]=>
+              string(25) "2026-07-13T12:06:22+00:00"
+              ["visibleOnPrintouts"]=>
+              bool(true)
+              ["wholeUnitReplacement"]=>
+              bool(false)
+              ["laborTier"]=>
+              NULL
+              ["minimumQuantity"]=>
+              NULL
+              ["desiredQuantity"]=>
+              NULL
+              ["pricingOptions"]=>
+              NULL
+            }
+            ["priceRange"]=>
+            string(5) "STOCK"
+            ["quantity"]=>
+            string(1) "1"
+            ["quantityCharged"]=>
+            string(1) "0"
+            ["quantityDispatched"]=>
+            string(1) "0"
+            ["price"]=>
+            string(6) "595.00"
+            ["currency"]=>
+            string(3) "GBP"
+            ["vat"]=>
+            string(2) "20"
+            ["discount"]=>
+            string(4) "0.00"
+            ["notes"]=>
+            string(14) "1 x eng mounts"
+            ["isHidden"]=>
+            bool(false)
+            ["serialNumber"]=>
+            NULL
+            ["originalSerialNumber"]=>
+            NULL
+            ["imeiNumber"]=>
+            NULL
+            ["extNumber"]=>
+            NULL
+            ["originalPartNumber"]=>
+            NULL
+            ["pricingOption"]=>
+            NULL
+            ["purchasePrice"]=>
+            string(4) "0.00"
+            ["total0"]=>
+            string(6) "595.00"
+            ["total"]=>
+            string(6) "714.00"
+            ["totalCharged0"]=>
+            string(4) "0.00"
+            ["totalCharged"]=>
+            string(4) "0.00"
+            ["totalRemaining0"]=>
+            string(6) "595.00"
+            ["totalRemaining"]=>
+            string(6) "714.00"
+            ["statusCode"]=>
+            NULL
+            ["statusCodeDescription"]=>
+            NULL
+            ["status"]=>
+            NULL
+            ["visibleForCustomer"]=>
+            bool(true)
+            ["stock"]=>
+            NULL
+            ["createdBy"]=>
+            NULL
+            ["customFields"]=>
+            object(stdClass)#169 (0) {
+            }
+          }
+          [1]=>
+          object(stdClass)#170 (35) {
+            ["href"]=>
+            string(68) "https://cvelectronics.fixably.com/api/v3/orders/20029559/lines/52071"
+            ["id"]=>
+            int(52071)
+            ["code"]=>
+            string(10) "DAEC07-CON"
+            ["name"]=>
+            string(32) "Paccar ECM Connector Replacement"
+            ["product"]=>
+            object(stdClass)#171 (39) {
+              ["href"]=>
+              string(54) "https://cvelectronics.fixably.com/api/v3/products/1097"
+              ["id"]=>
+              int(1097)
+              ["code"]=>
+              string(10) "DAEC07-CON"
+              ["partNumber"]=>
+              string(10) "DEAC07-CON"
+              ["ean"]=>
+              NULL
+              ["name"]=>
+              string(32) "Paccar ECM Connector Replacement"
+              ["description"]=>
+              string(0) ""
+              ["family"]=>
+              NULL
+              ["line"]=>
+              NULL
+              ["version"]=>
+              NULL
+              ["type"]=>
+              int(0)
+              ["typeString"]=>
+              string(7) "Service"
+              ["category"]=>
+              int(0)
+              ["categoryString"]=>
+              string(7) "General"
+              ["vat"]=>
+              string(5) "20.00"
+              ["web"]=>
+              NULL
+              ["purchaseStockPrice"]=>
+              string(4) "0.00"
+              ["purchaseExchangePrice"]=>
+              string(4) "0.00"
+              ["stockPrice"]=>
+              string(5) "85.00"
+              ["exchangePrice"]=>
+              string(4) "0.00"
+              ["manufacturer"]=>
+              string(0) ""
+              ["markup"]=>
+              string(4) "0.00"
+              ["serialized"]=>
+              bool(false)
+              ["autoGenerateSerialNumber"]=>
+              bool(false)
+              ["serialNumberPrefix"]=>
+              NULL
+              ["fixed"]=>
+              bool(false)
+              ["tags"]=>
+              NULL
+              ["eeeCode"]=>
+              NULL
+              ["provider"]=>
+              NULL
+              ["identifier"]=>
+              NULL
+              ["customFields"]=>
+              object(stdClass)#172 (1) {
+                ["master-part"]=>
+                string(6) "DAEC07"
+              }
+              ["createdAt"]=>
+              string(25) "2023-10-11T13:08:50+00:00"
+              ["updatedAt"]=>
+              string(25) "2026-07-15T12:11:40+00:00"
+              ["visibleOnPrintouts"]=>
+              bool(true)
+              ["wholeUnitReplacement"]=>
+              bool(false)
+              ["laborTier"]=>
+              NULL
+              ["minimumQuantity"]=>
+              NULL
+              ["desiredQuantity"]=>
+              NULL
+              ["pricingOptions"]=>
+              NULL
+            }
+            ["priceRange"]=>
+            string(5) "STOCK"
+            ["quantity"]=>
+            string(1) "1"
+            ["quantityCharged"]=>
+            string(1) "0"
+            ["quantityDispatched"]=>
+            string(1) "0"
+            ["price"]=>
+            string(5) "85.00"
+            ["currency"]=>
+            string(3) "GBP"
+            ["vat"]=>
+            string(2) "20"
+            ["discount"]=>
+            string(4) "0.00"
+            ["notes"]=>
+            string(0) ""
+            ["isHidden"]=>
+            bool(false)
+            ["serialNumber"]=>
+            NULL
+            ["originalSerialNumber"]=>
+            NULL
+            ["imeiNumber"]=>
+            NULL
+            ["extNumber"]=>
+            NULL
+            ["originalPartNumber"]=>
+            NULL
+            ["pricingOption"]=>
+            NULL
+            ["purchasePrice"]=>
+            string(4) "0.00"
+            ["total0"]=>
+            string(5) "85.00"
+            ["total"]=>
+            string(6) "102.00"
+            ["totalCharged0"]=>
+            string(4) "0.00"
+            ["totalCharged"]=>
+            string(4) "0.00"
+            ["totalRemaining0"]=>
+            string(5) "85.00"
+            ["totalRemaining"]=>
+            string(6) "102.00"
+            ["statusCode"]=>
+            NULL
+            ["statusCodeDescription"]=>
+            NULL
+            ["status"]=>
+            NULL
+            ["visibleForCustomer"]=>
+            bool(true)
+            ["stock"]=>
+            NULL
+            ["createdBy"]=>
+            NULL
+            ["customFields"]=>
+            object(stdClass)#173 (0) {
+            }
+          }
+          [2]=>
+          object(stdClass)#174 (35) {
+            ["href"]=>
+            string(68) "https://cvelectronics.fixably.com/api/v3/orders/20029559/lines/52409"
+            ["id"]=>
+            int(52409)
+            ["code"]=>
+            string(21) "L-ADBLUE DOSING PUMPS"
+            ["name"]=>
+            string(21) "L-ADBLUE DOSING PUMPS"
+            ["product"]=>
+            object(stdClass)#175 (39) {
+              ["href"]=>
+              string(54) "https://cvelectronics.fixably.com/api/v3/products/2594"
+              ["id"]=>
+              int(2594)
+              ["code"]=>
+              string(21) "L-ADBLUE DOSING PUMPS"
+              ["partNumber"]=>
+              string(21) "L-ADBLUE DOSING PUMPS"
+              ["ean"]=>
+              NULL
+              ["name"]=>
+              string(29) "L-ADBLUE DOSING PUMPS LEAFLET"
+              ["description"]=>
+              string(11) "CVE Leaflet"
+              ["family"]=>
+              NULL
+              ["line"]=>
+              NULL
+              ["version"]=>
+              NULL
+              ["type"]=>
+              int(4)
+              ["typeString"]=>
+              string(5) "Other"
+              ["category"]=>
+              int(0)
+              ["categoryString"]=>
+              string(7) "General"
+              ["vat"]=>
+              string(5) "20.00"
+              ["web"]=>
+              NULL
+              ["purchaseStockPrice"]=>
+              string(4) "0.00"
+              ["purchaseExchangePrice"]=>
+              string(4) "0.00"
+              ["stockPrice"]=>
+              string(4) "0.00"
+              ["exchangePrice"]=>
+              string(4) "0.00"
+              ["manufacturer"]=>
+              string(0) ""
+              ["markup"]=>
+              string(4) "0.00"
+              ["serialized"]=>
+              bool(false)
+              ["autoGenerateSerialNumber"]=>
+              bool(false)
+              ["serialNumberPrefix"]=>
+              NULL
+              ["fixed"]=>
+              bool(false)
+              ["tags"]=>
+              NULL
+              ["eeeCode"]=>
+              NULL
+              ["provider"]=>
+              NULL
+              ["identifier"]=>
+              NULL
+              ["customFields"]=>
+              object(stdClass)#176 (0) {
+              }
+              ["createdAt"]=>
+              string(25) "2026-07-03T11:09:22+00:00"
+              ["updatedAt"]=>
+              string(25) "2026-07-20T10:25:03+00:00"
+              ["visibleOnPrintouts"]=>
+              bool(true)
+              ["wholeUnitReplacement"]=>
+              bool(false)
+              ["laborTier"]=>
+              NULL
+              ["minimumQuantity"]=>
+              NULL
+              ["desiredQuantity"]=>
+              NULL
+              ["pricingOptions"]=>
+              NULL
+            }
+            ["priceRange"]=>
+            string(5) "STOCK"
+            ["quantity"]=>
+            string(1) "1"
+            ["quantityCharged"]=>
+            string(1) "0"
+            ["quantityDispatched"]=>
+            string(1) "0"
+            ["price"]=>
+            string(4) "0.00"
+            ["currency"]=>
+            string(3) "GBP"
+            ["vat"]=>
+            string(1) "0"
+            ["discount"]=>
+            string(4) "0.00"
+            ["notes"]=>
+            string(0) ""
+            ["isHidden"]=>
+            bool(false)
+            ["serialNumber"]=>
+            NULL
+            ["originalSerialNumber"]=>
+            NULL
+            ["imeiNumber"]=>
+            NULL
+            ["extNumber"]=>
+            NULL
+            ["originalPartNumber"]=>
+            NULL
+            ["pricingOption"]=>
+            NULL
+            ["purchasePrice"]=>
+            string(4) "0.00"
+            ["total0"]=>
+            string(4) "0.00"
+            ["total"]=>
+            string(4) "0.00"
+            ["totalCharged0"]=>
+            string(4) "0.00"
+            ["totalCharged"]=>
+            string(4) "0.00"
+            ["totalRemaining0"]=>
+            string(4) "0.00"
+            ["totalRemaining"]=>
+            string(4) "0.00"
+            ["statusCode"]=>
+            NULL
+            ["statusCodeDescription"]=>
+            NULL
+            ["status"]=>
+            NULL
+            ["visibleForCustomer"]=>
+            bool(true)
+            ["stock"]=>
+            NULL
+            ["createdBy"]=>
+            NULL
+            ["customFields"]=>
+            object(stdClass)#177 (0) {
+            }
+          }
+        }
+        ["href"]=>
+        string(62) "https://cvelectronics.fixably.com/api/v3/orders/20029559/lines"
+      }
+      ["tasks"]=>
+      object(stdClass)#178 (1) {
+        ["href"]=>
+        string(62) "https://cvelectronics.fixably.com/api/v3/orders/20029559/tasks"
+      }
+      ["total"]=>
+      string(6) "816.00"
+      ["total0"]=>
+      string(6) "680.00"
+      ["totalCharged"]=>
+      string(4) "0.00"
+      ["totalRemaining"]=>
+      string(6) "816.00"
+      ["trackingNumber"]=>
+      string(0) ""
+      ["inboundTrackingNumber"]=>
+      string(0) ""
+      ["customFields"]=>
+      object(stdClass)#179 (3) {
+        ["1st-technician-paused"]=>
+        bool(true)
+        ["reg-no"]=>
+        string(7) "IRZ4723"
+        ["make"]=>
+        string(6) "Daf CF"
+      }
+      ["costEstimates"]=>
+      object(stdClass)#180 (1) {
+        ["href"]=>
+        string(70) "https://cvelectronics.fixably.com/api/v3/cost-estimates/order/20029559"
+      }
+      ["repair"]=>
+      NULL
+      ["isRepeatRepair"]=>
+      bool(false)
+      ["targetGradeId"]=>
+      NULL
+      ["economicsMode"]=>
+      NULL
+    }
+  }
+  ["totalItems"]=>
+  int(1)
+}

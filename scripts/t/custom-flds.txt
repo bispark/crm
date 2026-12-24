@@ -1,0 +1,3000 @@
+
+
+object(stdClass)#46 (29) {
+  ["href"]=>
+  string(63) "https://cvelectronics-sandbox.fixably.com/api/v3/customers/1045"
+  ["id"]=>
+  int(1045)
+  ["firstName"]=>
+  string(5) "fanem"
+  ["lastName"]=>
+  string(5) "lname"
+  ["company"]=>
+  string(14) "comp1761755352"
+  ["phone"]=>
+  string(13) "+911234567892"
+  ["email"]=>
+  string(22) "1761755352@example.com"
+  ["shippingAddress"]=>
+  NULL
+  ["billingAddress"]=>
+  NULL
+  ["allShippingAddresses"]=>
+  array(0) {
+  }
+  ["businessId"]=>
+  NULL
+  ["vatNumber"]=>
+  string(0) ""
+  ["group"]=>
+  NULL
+  ["language"]=>
+  string(2) "en"
+  ["provider"]=>
+  NULL
+  ["identifier"]=>
+  NULL
+  ["allowShareEmail"]=>
+  bool(true)
+  ["parent"]=>
+  NULL
+  ["children"]=>
+  object(stdClass)#45 (1) {
+    ["href"]=>
+    string(72) "https://cvelectronics-sandbox.fixably.com/api/v3/customers/1045/children"
+  }
+  ["priority"]=>
+  int(0)
+  ["notes"]=>
+  string(0) ""
+  ["tags"]=>
+  array(0) {
+  }
+  ["roles"]=>
+  object(stdClass)#47 (1) {
+    ["href"]=>
+    string(69) "https://cvelectronics-sandbox.fixably.com/api/v3/customers/1045/roles"
+  }
+  ["createdAt"]=>
+  string(24) "2025-10-29T16:26:24+0000"
+  ["updatedAt"]=>
+  string(24) "2025-10-29T16:29:13+0000"
+  ["customFields"]=>
+  object(stdClass)#48 (0) {
+  }
+  ["ssn"]=>
+  NULL
+  ["defaultPaymentTerm"]=>
+  NULL
+  ["bypassPaymentIntegration"]=>
+  bool(false)
+
+
+object(stdClass)#52 (6) {
+  ["devices"]=>
+  object(stdClass)#51 (2) {
+    ["domain"]=>
+    object(stdClass)#46 (2) {
+      ["features"]=>
+      array(3) {
+        [0]=>
+        string(6) "search"
+        [1]=>
+        string(11) "orderEvents"
+        [2]=>
+        string(9) "batchEdit"
+      }
+      ["visibilityFields"]=>
+      array(5) {
+        [0]=>
+        object(stdClass)#45 (2) {
+          ["id"]=>
+          int(4)
+          ["name"]=>
+          string(6) "Macros"
+        }
+        [1]=>
+        object(stdClass)#47 (2) {
+          ["id"]=>
+          int(8)
+          ["name"]=>
+          string(9) "Printouts"
+        }
+        [2]=>
+        object(stdClass)#48 (2) {
+          ["id"]=>
+          int(16)
+          ["name"]=>
+          string(11) "Device card"
+        }
+        [3]=>
+        object(stdClass)#49 (2) {
+          ["id"]=>
+          int(32)
+          ["name"]=>
+          string(3) "API"
+        }
+        [4]=>
+        object(stdClass)#50 (2) {
+          ["id"]=>
+          int(1024)
+          ["name"]=>
+          string(16) "Message template"
+        }
+      }
+    }
+    ["fields"]=>
+    array(0) {
+    }
+  }
+  ["orders"]=>
+  object(stdClass)#59 (2) {
+    ["domain"]=>
+    object(stdClass)#53 (2) {
+      ["features"]=>
+      array(4) {
+        [0]=>
+        string(6) "search"
+        [1]=>
+        string(11) "orderEvents"
+        [2]=>
+        string(9) "orderIcon"
+        [3]=>
+        string(9) "batchEdit"
+      }
+      ["visibilityFields"]=>
+      array(5) {
+        [0]=>
+        object(stdClass)#54 (2) {
+          ["id"]=>
+          int(4)
+          ["name"]=>
+          string(6) "Macros"
+        }
+        [1]=>
+        object(stdClass)#55 (2) {
+          ["id"]=>
+          int(8)
+          ["name"]=>
+          string(9) "Printouts"
+        }
+        [2]=>
+        object(stdClass)#56 (2) {
+          ["id"]=>
+          int(32)
+          ["name"]=>
+          string(3) "API"
+        }
+        [3]=>
+        object(stdClass)#57 (2) {
+          ["id"]=>
+          int(64)
+          ["name"]=>
+          string(11) "Order lists"
+        }
+        [4]=>
+        object(stdClass)#58 (2) {
+          ["id"]=>
+          int(2048)
+          ["name"]=>
+          string(17) "Invoice Printouts"
+        }
+      }
+    }
+    ["fields"]=>
+    array(16) {
+      [0]=>
+      object(stdClass)#60 (11) {
+        ["id"]=>
+        int(40)
+        ["name"]=>
+        string(23) "1st Technician - Paused"
+        ["canonicalName"]=>
+        string(21) "1st-technician-paused"
+        ["description"]=>
+        string(23) "Is technician 1 paused?"
+        ["visibility"]=>
+        object(stdClass)#61 (5) {
+          ["4"]=>
+          bool(true)
+          ["8"]=>
+          bool(true)
+          ["32"]=>
+          bool(true)
+          ["64"]=>
+          bool(true)
+          ["2048"]=>
+          bool(false)
+        }
+        ["permissions"]=>
+        object(stdClass)#62 (6) {
+          ["1"]=>
+          bool(true)
+          ["2"]=>
+          bool(true)
+          ["4"]=>
+          bool(true)
+          ["8"]=>
+          bool(true)
+          ["16"]=>
+          bool(true)
+          ["32"]=>
+          bool(true)
+        }
+        ["type"]=>
+        string(5) "yesno"
+        ["enabled"]=>
+        bool(true)
+        ["options"]=>
+        array(1) {
+          [0]=>
+          object(stdClass)#63 (2) {
+            ["id"]=>
+            int(8)
+            ["name"]=>
+            string(18) "Render as dropdown"
+          }
+        }
+        ["multiValues"]=>
+        array(0) {
+        }
+        ["features"]=>
+        object(stdClass)#64 (4) {
+          ["search"]=>
+          bool(false)
+          ["orderEvents"]=>
+          bool(false)
+          ["orderIcon"]=>
+          string(6) "coffee"
+          ["batchEdit"]=>
+          bool(false)
+        }
+      }
+      [1]=>
+      object(stdClass)#65 (11) {
+        ["id"]=>
+        int(1)
+        ["name"]=>
+        string(20) "Vehicle Registration"
+        ["canonicalName"]=>
+        string(20) "vehicle-registration"
+        ["description"]=>
+        string(20) "Vehicle Registration"
+        ["visibility"]=>
+        object(stdClass)#66 (5) {
+          ["4"]=>
+          bool(false)
+          ["8"]=>
+          bool(false)
+          ["32"]=>
+          bool(false)
+          ["64"]=>
+          bool(false)
+          ["2048"]=>
+          bool(false)
+        }
+        ["permissions"]=>
+        object(stdClass)#67 (6) {
+          ["1"]=>
+          bool(true)
+          ["2"]=>
+          bool(true)
+          ["4"]=>
+          bool(true)
+          ["8"]=>
+          bool(true)
+          ["16"]=>
+          bool(true)
+          ["32"]=>
+          bool(true)
+        }
+        ["type"]=>
+        string(4) "text"
+        ["enabled"]=>
+        bool(true)
+        ["options"]=>
+        array(0) {
+        }
+        ["multiValues"]=>
+        array(0) {
+        }
+        ["features"]=>
+        object(stdClass)#68 (4) {
+          ["search"]=>
+          bool(true)
+          ["orderEvents"]=>
+          bool(false)
+          ["orderIcon"]=>
+          string(4) "plus"
+          ["batchEdit"]=>
+          bool(false)
+        }
+      }
+      [2]=>
+      object(stdClass)#69 (11) {
+        ["id"]=>
+        int(2)
+        ["name"]=>
+        string(19) "Vehicle Chassis No."
+        ["canonicalName"]=>
+        string(18) "vehicle-chassis-no"
+        ["description"]=>
+        string(19) "Vehicle Chassis No."
+        ["visibility"]=>
+        object(stdClass)#70 (5) {
+          ["4"]=>
+          bool(false)
+          ["8"]=>
+          bool(false)
+          ["32"]=>
+          bool(false)
+          ["64"]=>
+          bool(false)
+          ["2048"]=>
+          bool(false)
+        }
+        ["permissions"]=>
+        object(stdClass)#71 (6) {
+          ["1"]=>
+          bool(true)
+          ["2"]=>
+          bool(true)
+          ["4"]=>
+          bool(true)
+          ["8"]=>
+          bool(true)
+          ["16"]=>
+          bool(true)
+          ["32"]=>
+          bool(true)
+        }
+        ["type"]=>
+        string(4) "text"
+        ["enabled"]=>
+        bool(true)
+        ["options"]=>
+        array(0) {
+        }
+        ["multiValues"]=>
+        array(0) {
+        }
+        ["features"]=>
+        object(stdClass)#72 (4) {
+          ["search"]=>
+          bool(true)
+          ["orderEvents"]=>
+          bool(false)
+          ["orderIcon"]=>
+          string(4) "plus"
+          ["batchEdit"]=>
+          bool(false)
+        }
+      }
+      [3]=>
+      object(stdClass)#73 (11) {
+        ["id"]=>
+        int(3)
+        ["name"]=>
+        string(5) "Fault"
+        ["canonicalName"]=>
+        string(5) "fault"
+        ["description"]=>
+        string(5) "Fault"
+        ["visibility"]=>
+        object(stdClass)#74 (5) {
+          ["4"]=>
+          bool(false)
+          ["8"]=>
+          bool(false)
+          ["32"]=>
+          bool(false)
+          ["64"]=>
+          bool(false)
+          ["2048"]=>
+          bool(false)
+        }
+        ["permissions"]=>
+        object(stdClass)#75 (6) {
+          ["1"]=>
+          bool(true)
+          ["2"]=>
+          bool(true)
+          ["4"]=>
+          bool(true)
+          ["8"]=>
+          bool(true)
+          ["16"]=>
+          bool(true)
+          ["32"]=>
+          bool(true)
+        }
+        ["type"]=>
+        string(4) "text"
+        ["enabled"]=>
+        bool(true)
+        ["options"]=>
+        array(0) {
+        }
+        ["multiValues"]=>
+        array(0) {
+        }
+        ["features"]=>
+        object(stdClass)#76 (4) {
+          ["search"]=>
+          bool(false)
+          ["orderEvents"]=>
+          bool(false)
+          ["orderIcon"]=>
+          string(4) "plus"
+          ["batchEdit"]=>
+          bool(false)
+        }
+      }
+      [4]=>
+      object(stdClass)#77 (11) {
+        ["id"]=>
+        int(4)
+        ["name"]=>
+        string(16) "Additional Notes"
+        ["canonicalName"]=>
+        string(16) "additional-notes"
+        ["description"]=>
+        string(16) "Additional Notes"
+        ["visibility"]=>
+        object(stdClass)#78 (5) {
+          ["4"]=>
+          bool(false)
+          ["8"]=>
+          bool(false)
+          ["32"]=>
+          bool(false)
+          ["64"]=>
+          bool(false)
+          ["2048"]=>
+          bool(false)
+        }
+        ["permissions"]=>
+        object(stdClass)#79 (6) {
+          ["1"]=>
+          bool(true)
+          ["2"]=>
+          bool(true)
+          ["4"]=>
+          bool(true)
+          ["8"]=>
+          bool(true)
+          ["16"]=>
+          bool(true)
+          ["32"]=>
+          bool(true)
+        }
+        ["type"]=>
+        string(4) "text"
+        ["enabled"]=>
+        bool(true)
+        ["options"]=>
+        array(0) {
+        }
+        ["multiValues"]=>
+        array(0) {
+        }
+        ["features"]=>
+        object(stdClass)#80 (4) {
+          ["search"]=>
+          bool(false)
+          ["orderEvents"]=>
+          bool(false)
+          ["orderIcon"]=>
+          string(4) "plus"
+          ["batchEdit"]=>
+          bool(false)
+        }
+      }
+      [5]=>
+      object(stdClass)#81 (11) {
+        ["id"]=>
+        int(5)
+        ["name"]=>
+        string(11) "Chassis No."
+        ["canonicalName"]=>
+        string(10) "chassis-no"
+        ["description"]=>
+        string(0) ""
+        ["visibility"]=>
+        object(stdClass)#82 (5) {
+          ["4"]=>
+          bool(true)
+          ["8"]=>
+          bool(true)
+          ["32"]=>
+          bool(true)
+          ["64"]=>
+          bool(true)
+          ["2048"]=>
+          bool(false)
+        }
+        ["permissions"]=>
+        object(stdClass)#83 (6) {
+          ["1"]=>
+          bool(true)
+          ["2"]=>
+          bool(true)
+          ["4"]=>
+          bool(true)
+          ["8"]=>
+          bool(true)
+          ["16"]=>
+          bool(true)
+          ["32"]=>
+          bool(true)
+        }
+        ["type"]=>
+        string(4) "text"
+        ["enabled"]=>
+        bool(true)
+        ["options"]=>
+        array(0) {
+        }
+        ["multiValues"]=>
+        array(0) {
+        }
+        ["features"]=>
+        object(stdClass)#84 (4) {
+          ["search"]=>
+          bool(true)
+          ["orderEvents"]=>
+          bool(false)
+          ["orderIcon"]=>
+          string(4) "plus"
+          ["batchEdit"]=>
+          bool(false)
+        }
+      }
+      [6]=>
+      object(stdClass)#85 (11) {
+        ["id"]=>
+        int(6)
+        ["name"]=>
+        string(7) "Reg No."
+        ["canonicalName"]=>
+        string(6) "reg-no"
+        ["description"]=>
+        string(0) ""
+        ["visibility"]=>
+        object(stdClass)#86 (5) {
+          ["4"]=>
+          bool(true)
+          ["8"]=>
+          bool(true)
+          ["32"]=>
+          bool(true)
+          ["64"]=>
+          bool(true)
+          ["2048"]=>
+          bool(false)
+        }
+        ["permissions"]=>
+        object(stdClass)#87 (6) {
+          ["1"]=>
+          bool(true)
+          ["2"]=>
+          bool(true)
+          ["4"]=>
+          bool(true)
+          ["8"]=>
+          bool(true)
+          ["16"]=>
+          bool(true)
+          ["32"]=>
+          bool(true)
+        }
+        ["type"]=>
+        string(4) "text"
+        ["enabled"]=>
+        bool(true)
+        ["options"]=>
+        array(0) {
+        }
+        ["multiValues"]=>
+        array(0) {
+        }
+        ["features"]=>
+        object(stdClass)#88 (4) {
+          ["search"]=>
+          bool(true)
+          ["orderEvents"]=>
+          bool(false)
+          ["orderIcon"]=>
+          string(4) "plus"
+          ["batchEdit"]=>
+          bool(false)
+        }
+      }
+      [7]=>
+      object(stdClass)#89 (11) {
+        ["id"]=>
+        int(7)
+        ["name"]=>
+        string(4) "Make"
+        ["canonicalName"]=>
+        string(4) "make"
+        ["description"]=>
+        string(0) ""
+        ["visibility"]=>
+        object(stdClass)#90 (5) {
+          ["4"]=>
+          bool(false)
+          ["8"]=>
+          bool(false)
+          ["32"]=>
+          bool(true)
+          ["64"]=>
+          bool(true)
+          ["2048"]=>
+          bool(false)
+        }
+        ["permissions"]=>
+        object(stdClass)#91 (6) {
+          ["1"]=>
+          bool(true)
+          ["2"]=>
+          bool(true)
+          ["4"]=>
+          bool(true)
+          ["8"]=>
+          bool(true)
+          ["16"]=>
+          bool(true)
+          ["32"]=>
+          bool(true)
+        }
+        ["type"]=>
+        string(4) "text"
+        ["enabled"]=>
+        bool(true)
+        ["options"]=>
+        array(0) {
+        }
+        ["multiValues"]=>
+        array(0) {
+        }
+        ["features"]=>
+        object(stdClass)#92 (4) {
+          ["search"]=>
+          bool(true)
+          ["orderEvents"]=>
+          bool(false)
+          ["orderIcon"]=>
+          string(4) "plus"
+          ["batchEdit"]=>
+          bool(false)
+        }
+      }
+      [8]=>
+      object(stdClass)#93 (11) {
+        ["id"]=>
+        int(8)
+        ["name"]=>
+        string(5) "Model"
+        ["canonicalName"]=>
+        string(5) "model"
+        ["description"]=>
+        string(0) ""
+        ["visibility"]=>
+        object(stdClass)#94 (5) {
+          ["4"]=>
+          bool(false)
+          ["8"]=>
+          bool(false)
+          ["32"]=>
+          bool(true)
+          ["64"]=>
+          bool(true)
+          ["2048"]=>
+          bool(false)
+        }
+        ["permissions"]=>
+        object(stdClass)#95 (6) {
+          ["1"]=>
+          bool(true)
+          ["2"]=>
+          bool(true)
+          ["4"]=>
+          bool(true)
+          ["8"]=>
+          bool(true)
+          ["16"]=>
+          bool(true)
+          ["32"]=>
+          bool(true)
+        }
+        ["type"]=>
+        string(4) "text"
+        ["enabled"]=>
+        bool(true)
+        ["options"]=>
+        array(0) {
+        }
+        ["multiValues"]=>
+        array(0) {
+        }
+        ["features"]=>
+        object(stdClass)#96 (4) {
+          ["search"]=>
+          bool(true)
+          ["orderEvents"]=>
+          bool(false)
+          ["orderIcon"]=>
+          string(4) "plus"
+          ["batchEdit"]=>
+          bool(false)
+        }
+      }
+      [9]=>
+      object(stdClass)#97 (11) {
+        ["id"]=>
+        int(9)
+        ["name"]=>
+        string(4) "Year"
+        ["canonicalName"]=>
+        string(4) "year"
+        ["description"]=>
+        string(0) ""
+        ["visibility"]=>
+        object(stdClass)#98 (5) {
+          ["4"]=>
+          bool(false)
+          ["8"]=>
+          bool(false)
+          ["32"]=>
+          bool(false)
+          ["64"]=>
+          bool(false)
+          ["2048"]=>
+          bool(false)
+        }
+        ["permissions"]=>
+        object(stdClass)#99 (6) {
+          ["1"]=>
+          bool(true)
+          ["2"]=>
+          bool(true)
+          ["4"]=>
+          bool(true)
+          ["8"]=>
+          bool(true)
+          ["16"]=>
+          bool(true)
+          ["32"]=>
+          bool(true)
+        }
+        ["type"]=>
+        string(4) "text"
+        ["enabled"]=>
+        bool(true)
+        ["options"]=>
+        array(0) {
+        }
+        ["multiValues"]=>
+        array(0) {
+        }
+        ["features"]=>
+        object(stdClass)#100 (4) {
+          ["search"]=>
+          bool(true)
+          ["orderEvents"]=>
+          bool(false)
+          ["orderIcon"]=>
+          string(4) "plus"
+          ["batchEdit"]=>
+          bool(false)
+        }
+      }
+      [10]=>
+      object(stdClass)#101 (11) {
+        ["id"]=>
+        int(10)
+        ["name"]=>
+        string(12) "Service Type"
+        ["canonicalName"]=>
+        string(12) "service-type"
+        ["description"]=>
+        string(0) ""
+        ["visibility"]=>
+        object(stdClass)#102 (5) {
+          ["4"]=>
+          bool(true)
+          ["8"]=>
+          bool(false)
+          ["32"]=>
+          bool(true)
+          ["64"]=>
+          bool(true)
+          ["2048"]=>
+          bool(false)
+        }
+        ["permissions"]=>
+        object(stdClass)#103 (6) {
+          ["1"]=>
+          bool(true)
+          ["2"]=>
+          bool(true)
+          ["4"]=>
+          bool(true)
+          ["8"]=>
+          bool(true)
+          ["16"]=>
+          bool(true)
+          ["32"]=>
+          bool(true)
+        }
+        ["type"]=>
+        string(7) "options"
+        ["enabled"]=>
+        bool(true)
+        ["options"]=>
+        array(2) {
+          [0]=>
+          object(stdClass)#104 (2) {
+            ["id"]=>
+            int(16)
+            ["name"]=>
+            string(25) "Allow multiple selections"
+          }
+          [1]=>
+          object(stdClass)#105 (2) {
+            ["id"]=>
+            int(32)
+            ["name"]=>
+            string(37) "Render multi selections as checkboxes"
+          }
+        }
+        ["multiValues"]=>
+        array(10) {
+          [0]=>
+          string(6) "Repair"
+          [1]=>
+          string(3) "New"
+          [2]=>
+          string(9) "BER / U/S"
+          [3]=>
+          string(8) "Outright"
+          [4]=>
+          string(8) "Warranty"
+          [5]=>
+          string(14) "No Fault Found"
+          [6]=>
+          string(19) "Warranty - Accepted"
+          [7]=>
+          string(19) "Warranty - Rejected"
+          [8]=>
+          string(3) "N/A"
+          [9]=>
+          string(8) "Exchange"
+        }
+        ["features"]=>
+        object(stdClass)#106 (4) {
+          ["search"]=>
+          bool(true)
+          ["orderEvents"]=>
+          bool(false)
+          ["orderIcon"]=>
+          string(4) "plus"
+          ["batchEdit"]=>
+          bool(false)
+        }
+      }
+      [11]=>
+      object(stdClass)#107 (11) {
+        ["id"]=>
+        int(36)
+        ["name"]=>
+        string(14) "Warranty Ref 1"
+        ["canonicalName"]=>
+        string(14) "warranty-ref-1"
+        ["description"]=>
+        string(0) ""
+        ["visibility"]=>
+        object(stdClass)#108 (5) {
+          ["4"]=>
+          bool(true)
+          ["8"]=>
+          bool(false)
+          ["32"]=>
+          bool(true)
+          ["64"]=>
+          bool(true)
+          ["2048"]=>
+          bool(true)
+        }
+        ["permissions"]=>
+        object(stdClass)#109 (6) {
+          ["1"]=>
+          bool(false)
+          ["2"]=>
+          bool(false)
+          ["4"]=>
+          bool(false)
+          ["8"]=>
+          bool(true)
+          ["16"]=>
+          bool(true)
+          ["32"]=>
+          bool(true)
+        }
+        ["type"]=>
+        string(7) "numeric"
+        ["enabled"]=>
+        bool(true)
+        ["options"]=>
+        array(0) {
+        }
+        ["multiValues"]=>
+        array(0) {
+        }
+        ["features"]=>
+        object(stdClass)#110 (4) {
+          ["search"]=>
+          bool(true)
+          ["orderEvents"]=>
+          bool(false)
+          ["orderIcon"]=>
+          string(12) "window-close"
+          ["batchEdit"]=>
+          bool(false)
+        }
+      }
+      [12]=>
+      object(stdClass)#111 (11) {
+        ["id"]=>
+        int(37)
+        ["name"]=>
+        string(14) "Warranty Ref 2"
+        ["canonicalName"]=>
+        string(14) "warranty-ref-2"
+        ["description"]=>
+        string(0) ""
+        ["visibility"]=>
+        object(stdClass)#112 (5) {
+          ["4"]=>
+          bool(true)
+          ["8"]=>
+          bool(false)
+          ["32"]=>
+          bool(true)
+          ["64"]=>
+          bool(true)
+          ["2048"]=>
+          bool(true)
+        }
+        ["permissions"]=>
+        object(stdClass)#113 (6) {
+          ["1"]=>
+          bool(false)
+          ["2"]=>
+          bool(false)
+          ["4"]=>
+          bool(false)
+          ["8"]=>
+          bool(true)
+          ["16"]=>
+          bool(true)
+          ["32"]=>
+          bool(true)
+        }
+        ["type"]=>
+        string(7) "numeric"
+        ["enabled"]=>
+        bool(true)
+        ["options"]=>
+        array(0) {
+        }
+        ["multiValues"]=>
+        array(0) {
+        }
+        ["features"]=>
+        object(stdClass)#114 (4) {
+          ["search"]=>
+          bool(true)
+          ["orderEvents"]=>
+          bool(false)
+          ["orderIcon"]=>
+          string(12) "window-close"
+          ["batchEdit"]=>
+          bool(false)
+        }
+      }
+      [13]=>
+      object(stdClass)#115 (11) {
+        ["id"]=>
+        int(39)
+        ["name"]=>
+        string(14) "2nd Technician"
+        ["canonicalName"]=>
+        string(14) "2nd-technician"
+        ["description"]=>
+        string(0) ""
+        ["visibility"]=>
+        object(stdClass)#116 (5) {
+          ["4"]=>
+          bool(true)
+          ["8"]=>
+          bool(true)
+          ["32"]=>
+          bool(true)
+          ["64"]=>
+          bool(true)
+          ["2048"]=>
+          bool(false)
+        }
+        ["permissions"]=>
+        object(stdClass)#117 (6) {
+          ["1"]=>
+          bool(true)
+          ["2"]=>
+          bool(true)
+          ["4"]=>
+          bool(true)
+          ["8"]=>
+          bool(true)
+          ["16"]=>
+          bool(true)
+          ["32"]=>
+          bool(true)
+        }
+        ["type"]=>
+        string(7) "options"
+        ["enabled"]=>
+        bool(true)
+        ["options"]=>
+        array(0) {
+        }
+        ["multiValues"]=>
+        array(0) {
+        }
+        ["features"]=>
+        object(stdClass)#118 (4) {
+          ["search"]=>
+          bool(false)
+          ["orderEvents"]=>
+          bool(false)
+          ["orderIcon"]=>
+          string(6) "coffee"
+          ["batchEdit"]=>
+          bool(false)
+        }
+      }
+      [14]=>
+      object(stdClass)#119 (11) {
+        ["id"]=>
+        int(42)
+        ["name"]=>
+        string(23) "2nd Technician - Paused"
+        ["canonicalName"]=>
+        string(21) "2nd-technician-paused"
+        ["description"]=>
+        string(35) "Whether the technician 2 is paused "
+        ["visibility"]=>
+        object(stdClass)#120 (5) {
+          ["4"]=>
+          bool(true)
+          ["8"]=>
+          bool(true)
+          ["32"]=>
+          bool(true)
+          ["64"]=>
+          bool(true)
+          ["2048"]=>
+          bool(true)
+        }
+        ["permissions"]=>
+        object(stdClass)#121 (6) {
+          ["1"]=>
+          bool(true)
+          ["2"]=>
+          bool(true)
+          ["4"]=>
+          bool(true)
+          ["8"]=>
+          bool(true)
+          ["16"]=>
+          bool(true)
+          ["32"]=>
+          bool(true)
+        }
+        ["type"]=>
+        string(5) "yesno"
+        ["enabled"]=>
+        bool(true)
+        ["options"]=>
+        array(1) {
+          [0]=>
+          object(stdClass)#122 (2) {
+            ["id"]=>
+            int(8)
+            ["name"]=>
+            string(18) "Render as dropdown"
+          }
+        }
+        ["multiValues"]=>
+        array(0) {
+        }
+        ["features"]=>
+        object(stdClass)#123 (4) {
+          ["search"]=>
+          bool(false)
+          ["orderEvents"]=>
+          bool(true)
+          ["orderIcon"]=>
+          string(4) "plus"
+          ["batchEdit"]=>
+          bool(false)
+        }
+      }
+      [15]=>
+      object(stdClass)#124 (11) {
+        ["id"]=>
+        int(43)
+        ["name"]=>
+        string(18) "Engineer Completed"
+        ["canonicalName"]=>
+        string(18) "engineer-completed"
+        ["description"]=>
+        string(20) "Is the job complete?"
+        ["visibility"]=>
+        object(stdClass)#125 (5) {
+          ["4"]=>
+          bool(true)
+          ["8"]=>
+          bool(true)
+          ["32"]=>
+          bool(true)
+          ["64"]=>
+          bool(true)
+          ["2048"]=>
+          bool(true)
+        }
+        ["permissions"]=>
+        object(stdClass)#126 (6) {
+          ["1"]=>
+          bool(true)
+          ["2"]=>
+          bool(true)
+          ["4"]=>
+          bool(true)
+          ["8"]=>
+          bool(true)
+          ["16"]=>
+          bool(true)
+          ["32"]=>
+          bool(true)
+        }
+        ["type"]=>
+        string(5) "yesno"
+        ["enabled"]=>
+        bool(true)
+        ["options"]=>
+        array(1) {
+          [0]=>
+          object(stdClass)#127 (2) {
+            ["id"]=>
+            int(8)
+            ["name"]=>
+            string(18) "Render as dropdown"
+          }
+        }
+        ["multiValues"]=>
+        array(0) {
+        }
+        ["features"]=>
+        object(stdClass)#128 (4) {
+          ["search"]=>
+          bool(false)
+          ["orderEvents"]=>
+          bool(false)
+          ["orderIcon"]=>
+          string(4) "plus"
+          ["batchEdit"]=>
+          bool(false)
+        }
+      }
+    }
+  }
+  ["orderlines"]=>
+  object(stdClass)#133 (2) {
+    ["domain"]=>
+    object(stdClass)#129 (2) {
+      ["features"]=>
+      array(0) {
+      }
+      ["visibilityFields"]=>
+      array(3) {
+        [0]=>
+        object(stdClass)#130 (2) {
+          ["id"]=>
+          int(32)
+          ["name"]=>
+          string(3) "API"
+        }
+        [1]=>
+        object(stdClass)#131 (2) {
+          ["id"]=>
+          int(128)
+          ["name"]=>
+          string(10) "Order view"
+        }
+        [2]=>
+        object(stdClass)#132 (2) {
+          ["id"]=>
+          int(8)
+          ["name"]=>
+          string(9) "Printouts"
+        }
+      }
+    }
+    ["fields"]=>
+    array(0) {
+    }
+  }
+  ["products"]=>
+  object(stdClass)#139 (2) {
+    ["domain"]=>
+    object(stdClass)#134 (2) {
+      ["features"]=>
+      array(1) {
+        [0]=>
+        string(6) "search"
+      }
+      ["visibilityFields"]=>
+      array(4) {
+        [0]=>
+        object(stdClass)#135 (2) {
+          ["id"]=>
+          int(1)
+          ["name"]=>
+          string(12) "Product card"
+        }
+        [1]=>
+        object(stdClass)#136 (2) {
+          ["id"]=>
+          int(2)
+          ["name"]=>
+          string(19) "Product order lines"
+        }
+        [2]=>
+        object(stdClass)#137 (2) {
+          ["id"]=>
+          int(32)
+          ["name"]=>
+          string(3) "API"
+        }
+        [3]=>
+        object(stdClass)#138 (2) {
+          ["id"]=>
+          int(8)
+          ["name"]=>
+          string(9) "Printouts"
+        }
+      }
+    }
+    ["fields"]=>
+    array(4) {
+      [0]=>
+      object(stdClass)#140 (11) {
+        ["id"]=>
+        int(11)
+        ["name"]=>
+        string(9) "Exchange:"
+        ["canonicalName"]=>
+        string(8) "exchange"
+        ["description"]=>
+        string(108) "Old Unit to be returned. Please use attached UPS label and contact us on 01246 925500 to arrange the return."
+        ["visibility"]=>
+        object(stdClass)#141 (4) {
+          ["1"]=>
+          bool(true)
+          ["2"]=>
+          bool(true)
+          ["32"]=>
+          bool(true)
+          ["8"]=>
+          bool(true)
+        }
+        ["permissions"]=>
+        object(stdClass)#142 (6) {
+          ["1"]=>
+          bool(true)
+          ["2"]=>
+          bool(true)
+          ["4"]=>
+          bool(true)
+          ["8"]=>
+          bool(true)
+          ["16"]=>
+          bool(true)
+          ["32"]=>
+          bool(true)
+        }
+        ["type"]=>
+        string(4) "text"
+        ["enabled"]=>
+        bool(true)
+        ["options"]=>
+        array(0) {
+        }
+        ["multiValues"]=>
+        array(0) {
+        }
+        ["features"]=>
+        object(stdClass)#143 (1) {
+          ["search"]=>
+          bool(false)
+        }
+      }
+      [1]=>
+      object(stdClass)#144 (11) {
+        ["id"]=>
+        int(12)
+        ["name"]=>
+        string(12) "Vehicle Type"
+        ["canonicalName"]=>
+        string(12) "vehicle-type"
+        ["description"]=>
+        string(12) "Vehicle Type"
+        ["visibility"]=>
+        object(stdClass)#145 (4) {
+          ["1"]=>
+          bool(true)
+          ["2"]=>
+          bool(true)
+          ["32"]=>
+          bool(true)
+          ["8"]=>
+          bool(false)
+        }
+        ["permissions"]=>
+        object(stdClass)#146 (6) {
+          ["1"]=>
+          bool(true)
+          ["2"]=>
+          bool(true)
+          ["4"]=>
+          bool(true)
+          ["8"]=>
+          bool(true)
+          ["16"]=>
+          bool(true)
+          ["32"]=>
+          bool(true)
+        }
+        ["type"]=>
+        string(7) "options"
+        ["enabled"]=>
+        bool(true)
+        ["options"]=>
+        array(0) {
+        }
+        ["multiValues"]=>
+        array(0) {
+        }
+        ["features"]=>
+        object(stdClass)#147 (1) {
+          ["search"]=>
+          bool(false)
+        }
+      }
+      [2]=>
+      object(stdClass)#148 (11) {
+        ["id"]=>
+        int(32)
+        ["name"]=>
+        string(12) "Product Term"
+        ["canonicalName"]=>
+        string(12) "product-term"
+        ["description"]=>
+        string(12) "Product Term"
+        ["visibility"]=>
+        object(stdClass)#149 (4) {
+          ["1"]=>
+          bool(true)
+          ["2"]=>
+          bool(true)
+          ["32"]=>
+          bool(true)
+          ["8"]=>
+          bool(false)
+        }
+        ["permissions"]=>
+        object(stdClass)#150 (6) {
+          ["1"]=>
+          bool(true)
+          ["2"]=>
+          bool(true)
+          ["4"]=>
+          bool(true)
+          ["8"]=>
+          bool(true)
+          ["16"]=>
+          bool(true)
+          ["32"]=>
+          bool(true)
+        }
+        ["type"]=>
+        string(4) "text"
+        ["enabled"]=>
+        bool(true)
+        ["options"]=>
+        array(0) {
+        }
+        ["multiValues"]=>
+        array(0) {
+        }
+        ["features"]=>
+        object(stdClass)#151 (1) {
+          ["search"]=>
+          bool(false)
+        }
+      }
+      [3]=>
+      object(stdClass)#152 (11) {
+        ["id"]=>
+        int(44)
+        ["name"]=>
+        string(11) "Master Part"
+        ["canonicalName"]=>
+        string(11) "master-part"
+        ["description"]=>
+        string(11) "Master Part"
+        ["visibility"]=>
+        object(stdClass)#153 (4) {
+          ["1"]=>
+          bool(false)
+          ["2"]=>
+          bool(false)
+          ["32"]=>
+          bool(true)
+          ["8"]=>
+          bool(false)
+        }
+        ["permissions"]=>
+        object(stdClass)#154 (6) {
+          ["1"]=>
+          bool(true)
+          ["2"]=>
+          bool(true)
+          ["4"]=>
+          bool(true)
+          ["8"]=>
+          bool(true)
+          ["16"]=>
+          bool(true)
+          ["32"]=>
+          bool(true)
+        }
+        ["type"]=>
+        string(4) "text"
+        ["enabled"]=>
+        bool(true)
+        ["options"]=>
+        array(0) {
+        }
+        ["multiValues"]=>
+        array(0) {
+        }
+        ["features"]=>
+        object(stdClass)#155 (1) {
+          ["search"]=>
+          bool(false)
+        }
+      }
+    }
+  }
+  ["servicecontracts"]=>
+  object(stdClass)#160 (2) {
+    ["domain"]=>
+    object(stdClass)#156 (2) {
+      ["features"]=>
+      array(1) {
+        [0]=>
+        string(6) "search"
+      }
+      ["visibilityFields"]=>
+      array(3) {
+        [0]=>
+        object(stdClass)#157 (2) {
+          ["id"]=>
+          int(16)
+          ["name"]=>
+          string(11) "Device card"
+        }
+        [1]=>
+        object(stdClass)#158 (2) {
+          ["id"]=>
+          int(32)
+          ["name"]=>
+          string(3) "API"
+        }
+        [2]=>
+        object(stdClass)#159 (2) {
+          ["id"]=>
+          int(512)
+          ["name"]=>
+          string(12) "Alarm pop-up"
+        }
+      }
+    }
+    ["fields"]=>
+    array(0) {
+    }
+  }
+  ["users"]=>
+  object(stdClass)#167 (2) {
+    ["domain"]=>
+    object(stdClass)#161 (2) {
+      ["features"]=>
+      array(1) {
+        [0]=>
+        string(6) "search"
+      }
+      ["visibilityFields"]=>
+      array(5) {
+        [0]=>
+        object(stdClass)#162 (2) {
+          ["id"]=>
+          int(4)
+          ["name"]=>
+          string(6) "Macros"
+        }
+        [1]=>
+        object(stdClass)#163 (2) {
+          ["id"]=>
+          int(8)
+          ["name"]=>
+          string(9) "Printouts"
+        }
+        [2]=>
+        object(stdClass)#164 (2) {
+          ["id"]=>
+          int(32)
+          ["name"]=>
+          string(3) "API"
+        }
+        [3]=>
+        object(stdClass)#165 (2) {
+          ["id"]=>
+          int(128)
+          ["name"]=>
+          string(10) "Order view"
+        }
+        [4]=>
+        object(stdClass)#166 (2) {
+          ["id"]=>
+          int(256)
+          ["name"]=>
+          string(9) "User card"
+        }
+      }
+    }
+    ["fields"]=>
+    array(21) {
+      [0]=>
+      object(stdClass)#168 (11) {
+        ["id"]=>
+        int(13)
+        ["name"]=>
+        string(16) "Can be invoiced	"
+        ["canonicalName"]=>
+        string(15) "can-be-invoiced"
+        ["description"]=>
+        string(16) "Can be invoiced	"
+        ["visibility"]=>
+        object(stdClass)#169 (5) {
+          ["4"]=>
+          bool(false)
+          ["8"]=>
+          bool(false)
+          ["32"]=>
+          bool(true)
+          ["128"]=>
+          bool(true)
+          ["256"]=>
+          bool(true)
+        }
+        ["permissions"]=>
+        object(stdClass)#170 (6) {
+          ["1"]=>
+          bool(true)
+          ["2"]=>
+          bool(true)
+          ["4"]=>
+          bool(true)
+          ["8"]=>
+          bool(true)
+          ["16"]=>
+          bool(true)
+          ["32"]=>
+          bool(true)
+        }
+        ["type"]=>
+        string(5) "yesno"
+        ["enabled"]=>
+        bool(true)
+        ["options"]=>
+        array(0) {
+        }
+        ["multiValues"]=>
+        array(0) {
+        }
+        ["features"]=>
+        object(stdClass)#171 (1) {
+          ["search"]=>
+          bool(false)
+        }
+      }
+      [1]=>
+      object(stdClass)#172 (11) {
+        ["id"]=>
+        int(14)
+        ["name"]=>
+        string(14) "Customer Type	"
+        ["canonicalName"]=>
+        string(13) "customer-type"
+        ["description"]=>
+        string(14) "Customer Type	"
+        ["visibility"]=>
+        object(stdClass)#173 (5) {
+          ["4"]=>
+          bool(true)
+          ["8"]=>
+          bool(false)
+          ["32"]=>
+          bool(true)
+          ["128"]=>
+          bool(true)
+          ["256"]=>
+          bool(true)
+        }
+        ["permissions"]=>
+        object(stdClass)#174 (6) {
+          ["1"]=>
+          bool(true)
+          ["2"]=>
+          bool(true)
+          ["4"]=>
+          bool(true)
+          ["8"]=>
+          bool(true)
+          ["16"]=>
+          bool(true)
+          ["32"]=>
+          bool(true)
+        }
+        ["type"]=>
+        string(7) "options"
+        ["enabled"]=>
+        bool(true)
+        ["options"]=>
+        array(1) {
+          [0]=>
+          object(stdClass)#175 (2) {
+            ["id"]=>
+            int(16)
+            ["name"]=>
+            string(25) "Allow multiple selections"
+          }
+        }
+        ["multiValues"]=>
+        array(9) {
+          [0]=>
+          string(13) "Bus and Coach"
+          [1]=>
+          string(7) "Haulage"
+          [2]=>
+          string(19) "Commercial Repairer"
+          [3]=>
+          string(5) "Plant"
+          [4]=>
+          string(19) "Vehicle Manufacture"
+          [5]=>
+          string(9) "Municipal"
+          [6]=>
+          string(13) "International"
+          [7]=>
+          string(5) "Lease"
+          [8]=>
+          string(6) "Factor"
+        }
+        ["features"]=>
+        object(stdClass)#176 (1) {
+          ["search"]=>
+          bool(true)
+        }
+      }
+      [2]=>
+      object(stdClass)#177 (11) {
+        ["id"]=>
+        int(15)
+        ["name"]=>
+        string(16) "Welcome Box Sent"
+        ["canonicalName"]=>
+        string(16) "welcome-box-sent"
+        ["description"]=>
+        string(16) "Welcome Box Sent"
+        ["visibility"]=>
+        object(stdClass)#178 (5) {
+          ["4"]=>
+          bool(true)
+          ["8"]=>
+          bool(false)
+          ["32"]=>
+          bool(true)
+          ["128"]=>
+          bool(true)
+          ["256"]=>
+          bool(true)
+        }
+        ["permissions"]=>
+        object(stdClass)#179 (6) {
+          ["1"]=>
+          bool(true)
+          ["2"]=>
+          bool(true)
+          ["4"]=>
+          bool(true)
+          ["8"]=>
+          bool(true)
+          ["16"]=>
+          bool(true)
+          ["32"]=>
+          bool(true)
+        }
+        ["type"]=>
+        string(5) "yesno"
+        ["enabled"]=>
+        bool(true)
+        ["options"]=>
+        array(0) {
+        }
+        ["multiValues"]=>
+        array(0) {
+        }
+        ["features"]=>
+        object(stdClass)#180 (1) {
+          ["search"]=>
+          bool(true)
+        }
+      }
+      [3]=>
+      object(stdClass)#181 (11) {
+        ["id"]=>
+        int(16)
+        ["name"]=>
+        string(17) "Welcome Pack Sent"
+        ["canonicalName"]=>
+        string(17) "welcome-pack-sent"
+        ["description"]=>
+        string(17) "Welcome Pack Sent"
+        ["visibility"]=>
+        object(stdClass)#182 (5) {
+          ["4"]=>
+          bool(true)
+          ["8"]=>
+          bool(false)
+          ["32"]=>
+          bool(true)
+          ["128"]=>
+          bool(true)
+          ["256"]=>
+          bool(true)
+        }
+        ["permissions"]=>
+        object(stdClass)#183 (6) {
+          ["1"]=>
+          bool(true)
+          ["2"]=>
+          bool(true)
+          ["4"]=>
+          bool(true)
+          ["8"]=>
+          bool(true)
+          ["16"]=>
+          bool(true)
+          ["32"]=>
+          bool(true)
+        }
+        ["type"]=>
+        string(5) "yesno"
+        ["enabled"]=>
+        bool(true)
+        ["options"]=>
+        array(0) {
+        }
+        ["multiValues"]=>
+        array(0) {
+        }
+        ["features"]=>
+        object(stdClass)#184 (1) {
+          ["search"]=>
+          bool(false)
+        }
+      }
+      [4]=>
+      object(stdClass)#185 (11) {
+        ["id"]=>
+        int(17)
+        ["name"]=>
+        string(4) "Lead"
+        ["canonicalName"]=>
+        string(4) "lead"
+        ["description"]=>
+        string(4) "Lead"
+        ["visibility"]=>
+        object(stdClass)#186 (5) {
+          ["4"]=>
+          bool(true)
+          ["8"]=>
+          bool(false)
+          ["32"]=>
+          bool(true)
+          ["128"]=>
+          bool(true)
+          ["256"]=>
+          bool(true)
+        }
+        ["permissions"]=>
+        object(stdClass)#187 (6) {
+          ["1"]=>
+          bool(true)
+          ["2"]=>
+          bool(true)
+          ["4"]=>
+          bool(true)
+          ["8"]=>
+          bool(true)
+          ["16"]=>
+          bool(true)
+          ["32"]=>
+          bool(true)
+        }
+        ["type"]=>
+        string(7) "options"
+        ["enabled"]=>
+        bool(true)
+        ["options"]=>
+        array(1) {
+          [0]=>
+          object(stdClass)#188 (2) {
+            ["id"]=>
+            int(16)
+            ["name"]=>
+            string(25) "Allow multiple selections"
+          }
+        }
+        ["multiValues"]=>
+        array(7) {
+          [0]=>
+          string(13) "Word Of Mouth"
+          [1]=>
+          string(8) "Facebook"
+          [2]=>
+          string(7) "Website"
+          [3]=>
+          string(9) "Catalogue"
+          [4]=>
+          string(8) "Linkedin"
+          [5]=>
+          string(5) "Other"
+          [6]=>
+          string(10) "Campaign 1"
+        }
+        ["features"]=>
+        object(stdClass)#189 (1) {
+          ["search"]=>
+          bool(true)
+        }
+      }
+      [5]=>
+      object(stdClass)#190 (11) {
+        ["id"]=>
+        int(18)
+        ["name"]=>
+        string(17) "Internal A/C Type"
+        ["canonicalName"]=>
+        string(17) "internal-a-c-type"
+        ["description"]=>
+        string(17) "Internal A/C Type"
+        ["visibility"]=>
+        object(stdClass)#191 (5) {
+          ["4"]=>
+          bool(false)
+          ["8"]=>
+          bool(false)
+          ["32"]=>
+          bool(true)
+          ["128"]=>
+          bool(true)
+          ["256"]=>
+          bool(true)
+        }
+        ["permissions"]=>
+        object(stdClass)#192 (6) {
+          ["1"]=>
+          bool(true)
+          ["2"]=>
+          bool(true)
+          ["4"]=>
+          bool(true)
+          ["8"]=>
+          bool(true)
+          ["16"]=>
+          bool(true)
+          ["32"]=>
+          bool(true)
+        }
+        ["type"]=>
+        string(7) "options"
+        ["enabled"]=>
+        bool(true)
+        ["options"]=>
+        array(1) {
+          [0]=>
+          object(stdClass)#193 (2) {
+            ["id"]=>
+            int(16)
+            ["name"]=>
+            string(25) "Allow multiple selections"
+          }
+        }
+        ["multiValues"]=>
+        array(5) {
+          [0]=>
+          string(43) "PLATINUM - 1000 Plus Vehicles or Nationwide"
+          [1]=>
+          string(68) "GOLD - Operator 50+ Vehicles Or Commercial Repairer - Multiple Sites"
+          [2]=>
+          string(69) "SILVER - Operator 10-49 Vehicles or Commercial Repairer - Single Site"
+          [3]=>
+          string(45) "BRONZE - Operator 4-10 Vehicles or Main Agent"
+          [4]=>
+          string(30) "COPPER - Operator 1-3 Vehicles"
+        }
+        ["features"]=>
+        object(stdClass)#194 (1) {
+          ["search"]=>
+          bool(true)
+        }
+      }
+      [6]=>
+      object(stdClass)#195 (11) {
+        ["id"]=>
+        int(19)
+        ["name"]=>
+        string(21) "F/B Date - ??-??-????"
+        ["canonicalName"]=>
+        string(8) "f-b-date"
+        ["description"]=>
+        string(21) "F/B Date - ??-??-????"
+        ["visibility"]=>
+        object(stdClass)#196 (5) {
+          ["4"]=>
+          bool(false)
+          ["8"]=>
+          bool(false)
+          ["32"]=>
+          bool(true)
+          ["128"]=>
+          bool(true)
+          ["256"]=>
+          bool(true)
+        }
+        ["permissions"]=>
+        object(stdClass)#197 (6) {
+          ["1"]=>
+          bool(true)
+          ["2"]=>
+          bool(true)
+          ["4"]=>
+          bool(true)
+          ["8"]=>
+          bool(true)
+          ["16"]=>
+          bool(true)
+          ["32"]=>
+          bool(true)
+        }
+        ["type"]=>
+        string(4) "text"
+        ["enabled"]=>
+        bool(true)
+        ["options"]=>
+        array(0) {
+        }
+        ["multiValues"]=>
+        array(0) {
+        }
+        ["features"]=>
+        object(stdClass)#198 (1) {
+          ["search"]=>
+          bool(true)
+        }
+      }
+      [7]=>
+      object(stdClass)#199 (11) {
+        ["id"]=>
+        int(20)
+        ["name"]=>
+        string(19) "F/B - Use Us Again?"
+        ["canonicalName"]=>
+        string(16) "f-b-use-us-again"
+        ["description"]=>
+        string(19) "F/B - Use Us Again?"
+        ["visibility"]=>
+        object(stdClass)#200 (5) {
+          ["4"]=>
+          bool(false)
+          ["8"]=>
+          bool(false)
+          ["32"]=>
+          bool(true)
+          ["128"]=>
+          bool(true)
+          ["256"]=>
+          bool(true)
+        }
+        ["permissions"]=>
+        object(stdClass)#201 (6) {
+          ["1"]=>
+          bool(true)
+          ["2"]=>
+          bool(true)
+          ["4"]=>
+          bool(true)
+          ["8"]=>
+          bool(true)
+          ["16"]=>
+          bool(true)
+          ["32"]=>
+          bool(true)
+        }
+        ["type"]=>
+        string(7) "options"
+        ["enabled"]=>
+        bool(true)
+        ["options"]=>
+        array(1) {
+          [0]=>
+          object(stdClass)#202 (2) {
+            ["id"]=>
+            int(16)
+            ["name"]=>
+            string(25) "Allow multiple selections"
+          }
+        }
+        ["multiValues"]=>
+        array(3) {
+          [0]=>
+          string(7) "1 - YES"
+          [1]=>
+          string(9) "2 - MAYBE"
+          [2]=>
+          string(6) "3 - NO"
+        }
+        ["features"]=>
+        object(stdClass)#203 (1) {
+          ["search"]=>
+          bool(true)
+        }
+      }
+      [8]=>
+      object(stdClass)#204 (11) {
+        ["id"]=>
+        int(21)
+        ["name"]=>
+        string(14) "Mercedes Fleet"
+        ["canonicalName"]=>
+        string(14) "mercedes-fleet"
+        ["description"]=>
+        string(14) "Mercedes Fleet"
+        ["visibility"]=>
+        object(stdClass)#205 (5) {
+          ["4"]=>
+          bool(true)
+          ["8"]=>
+          bool(false)
+          ["32"]=>
+          bool(true)
+          ["128"]=>
+          bool(true)
+          ["256"]=>
+          bool(true)
+        }
+        ["permissions"]=>
+        object(stdClass)#206 (6) {
+          ["1"]=>
+          bool(true)
+          ["2"]=>
+          bool(true)
+          ["4"]=>
+          bool(true)
+          ["8"]=>
+          bool(true)
+          ["16"]=>
+          bool(true)
+          ["32"]=>
+          bool(true)
+        }
+        ["type"]=>
+        string(7) "options"
+        ["enabled"]=>
+        bool(true)
+        ["options"]=>
+        array(0) {
+        }
+        ["multiValues"]=>
+        array(0) {
+        }
+        ["features"]=>
+        object(stdClass)#207 (1) {
+          ["search"]=>
+          bool(true)
+        }
+      }
+      [9]=>
+      object(stdClass)#208 (11) {
+        ["id"]=>
+        int(22)
+        ["name"]=>
+        string(12) "Scania Fleet"
+        ["canonicalName"]=>
+        string(12) "scania-fleet"
+        ["description"]=>
+        string(12) "Scania Fleet"
+        ["visibility"]=>
+        object(stdClass)#209 (5) {
+          ["4"]=>
+          bool(true)
+          ["8"]=>
+          bool(false)
+          ["32"]=>
+          bool(true)
+          ["128"]=>
+          bool(true)
+          ["256"]=>
+          bool(true)
+        }
+        ["permissions"]=>
+        object(stdClass)#210 (6) {
+          ["1"]=>
+          bool(true)
+          ["2"]=>
+          bool(true)
+          ["4"]=>
+          bool(true)
+          ["8"]=>
+          bool(true)
+          ["16"]=>
+          bool(true)
+          ["32"]=>
+          bool(true)
+        }
+        ["type"]=>
+        string(7) "options"
+        ["enabled"]=>
+        bool(true)
+        ["options"]=>
+        array(1) {
+          [0]=>
+          object(stdClass)#211 (2) {
+            ["id"]=>
+            int(16)
+            ["name"]=>
+            string(25) "Allow multiple selections"
+          }
+        }
+        ["multiValues"]=>
+        array(6) {
+          [0]=>
+          string(16) "Scania E6 - 50 +"
+          [1]=>
+          string(19) "Scania E6 - 11 - 49"
+          [2]=>
+          string(24) "Scania E6 - Less Than 10"
+          [3]=>
+          string(20) "Scania E4 / E5 - 10+"
+          [4]=>
+          string(28) "Scania E4 / E5 - Less Than10"
+          [5]=>
+          string(29) "Scania E4/E5/E6 - Less Than 3"
+        }
+        ["features"]=>
+        object(stdClass)#212 (1) {
+          ["search"]=>
+          bool(true)
+        }
+      }
+      [10]=>
+      object(stdClass)#213 (11) {
+        ["id"]=>
+        int(23)
+        ["name"]=>
+        string(11) "Volvo Fleet"
+        ["canonicalName"]=>
+        string(11) "volvo-fleet"
+        ["description"]=>
+        string(11) "Volvo Fleet"
+        ["visibility"]=>
+        object(stdClass)#214 (5) {
+          ["4"]=>
+          bool(true)
+          ["8"]=>
+          bool(false)
+          ["32"]=>
+          bool(true)
+          ["128"]=>
+          bool(true)
+          ["256"]=>
+          bool(true)
+        }
+        ["permissions"]=>
+        object(stdClass)#215 (6) {
+          ["1"]=>
+          bool(true)
+          ["2"]=>
+          bool(true)
+          ["4"]=>
+          bool(true)
+          ["8"]=>
+          bool(true)
+          ["16"]=>
+          bool(true)
+          ["32"]=>
+          bool(true)
+        }
+        ["type"]=>
+        string(7) "options"
+        ["enabled"]=>
+        bool(true)
+        ["options"]=>
+        array(1) {
+          [0]=>
+          object(stdClass)#216 (2) {
+            ["id"]=>
+            int(16)
+            ["name"]=>
+            string(25) "Allow multiple selections"
+          }
+        }
+        ["multiValues"]=>
+        array(6) {
+          [0]=>
+          string(15) "Volvo E6 - 50 +"
+          [1]=>
+          string(18) "Volvo E6 - 11 - 49"
+          [2]=>
+          string(23) "Volvo E6 - Less Than 10"
+          [3]=>
+          string(19) "Volvo E4 / E5 - 10+"
+          [4]=>
+          string(28) "Volvo E4 / E5 - Less Than 10"
+          [5]=>
+          string(28) "Volvo E4/E5/E6 - Less Than 3"
+        }
+        ["features"]=>
+        object(stdClass)#217 (1) {
+          ["search"]=>
+          bool(true)
+        }
+      }
+      [11]=>
+      object(stdClass)#218 (11) {
+        ["id"]=>
+        int(24)
+        ["name"]=>
+        string(9) "DAF Fleet"
+        ["canonicalName"]=>
+        string(9) "daf-fleet"
+        ["description"]=>
+        string(9) "DAF Fleet"
+        ["visibility"]=>
+        object(stdClass)#219 (5) {
+          ["4"]=>
+          bool(true)
+          ["8"]=>
+          bool(false)
+          ["32"]=>
+          bool(true)
+          ["128"]=>
+          bool(true)
+          ["256"]=>
+          bool(true)
+        }
+        ["permissions"]=>
+        object(stdClass)#220 (6) {
+          ["1"]=>
+          bool(true)
+          ["2"]=>
+          bool(true)
+          ["4"]=>
+          bool(true)
+          ["8"]=>
+          bool(true)
+          ["16"]=>
+          bool(true)
+          ["32"]=>
+          bool(true)
+        }
+        ["type"]=>
+        string(7) "options"
+        ["enabled"]=>
+        bool(true)
+        ["options"]=>
+        array(1) {
+          [0]=>
+          object(stdClass)#221 (2) {
+            ["id"]=>
+            int(16)
+            ["name"]=>
+            string(25) "Allow multiple selections"
+          }
+        }
+        ["multiValues"]=>
+        array(6) {
+          [0]=>
+          string(13) "DAF E6 - 50 +"
+          [1]=>
+          string(16) "DAF E6 - 11 - 49"
+          [2]=>
+          string(21) "DAF E6 - Less Than 10"
+          [3]=>
+          string(17) "DAF E4 / E5 - 10+"
+          [4]=>
+          string(25) "DAF E4 / E5 - Less Than10"
+          [5]=>
+          string(26) "DAF E4/E5/E6 - Less Than 3"
+        }
+        ["features"]=>
+        object(stdClass)#222 (1) {
+          ["search"]=>
+          bool(true)
+        }
+      }
+      [12]=>
+      object(stdClass)#223 (11) {
+        ["id"]=>
+        int(25)
+        ["name"]=>
+        string(9) "MAN Fleet"
+        ["canonicalName"]=>
+        string(9) "man-fleet"
+        ["description"]=>
+        string(9) "MAN Fleet"
+        ["visibility"]=>
+        object(stdClass)#224 (5) {
+          ["4"]=>
+          bool(true)
+          ["8"]=>
+          bool(false)
+          ["32"]=>
+          bool(true)
+          ["128"]=>
+          bool(true)
+          ["256"]=>
+          bool(true)
+        }
+        ["permissions"]=>
+        object(stdClass)#225 (6) {
+          ["1"]=>
+          bool(true)
+          ["2"]=>
+          bool(true)
+          ["4"]=>
+          bool(true)
+          ["8"]=>
+          bool(true)
+          ["16"]=>
+          bool(true)
+          ["32"]=>
+          bool(true)
+        }
+        ["type"]=>
+        string(7) "options"
+        ["enabled"]=>
+        bool(true)
+        ["options"]=>
+        array(1) {
+          [0]=>
+          object(stdClass)#226 (2) {
+            ["id"]=>
+            int(16)
+            ["name"]=>
+            string(25) "Allow multiple selections"
+          }
+        }
+        ["multiValues"]=>
+        array(6) {
+          [0]=>
+          string(13) "MAN E6 - 50 +"
+          [1]=>
+          string(16) "MAN E6 - 11 - 49"
+          [2]=>
+          string(21) "MAN E6 - Less Than 10"
+          [3]=>
+          string(17) "MAN E4 / E5 - 10+"
+          [4]=>
+          string(26) "MAN E4 / E5 - Less Than 10"
+          [5]=>
+          string(26) "MAN E4/E5/E6 - Less Than 3"
+        }
+        ["features"]=>
+        object(stdClass)#227 (1) {
+          ["search"]=>
+          bool(true)
+        }
+      }
+      [13]=>
+      object(stdClass)#228 (11) {
+        ["id"]=>
+        int(26)
+        ["name"]=>
+        string(11) "Iveco Fleet"
+        ["canonicalName"]=>
+        string(11) "iveco-fleet"
+        ["description"]=>
+        string(11) "Iveco Fleet"
+        ["visibility"]=>
+        object(stdClass)#229 (5) {
+          ["4"]=>
+          bool(true)
+          ["8"]=>
+          bool(false)
+          ["32"]=>
+          bool(true)
+          ["128"]=>
+          bool(true)
+          ["256"]=>
+          bool(true)
+        }
+        ["permissions"]=>
+        object(stdClass)#230 (6) {
+          ["1"]=>
+          bool(true)
+          ["2"]=>
+          bool(true)
+          ["4"]=>
+          bool(true)
+          ["8"]=>
+          bool(true)
+          ["16"]=>
+          bool(true)
+          ["32"]=>
+          bool(true)
+        }
+        ["type"]=>
+        string(7) "options"
+        ["enabled"]=>
+        bool(true)
+        ["options"]=>
+        array(1) {
+          [0]=>
+          object(stdClass)#231 (2) {
+            ["id"]=>
+            int(16)
+            ["name"]=>
+            string(25) "Allow multiple selections"
+          }
+        }
+        ["multiValues"]=>
+        array(6) {
+          [0]=>
+          string(14) "Iveco E6 - 50+"
+          [1]=>
+          string(18) "Iveco E6 - 11 - 49"
+          [2]=>
+          string(23) "Iveco E6 - Less Than 10"
+          [3]=>
+          string(20) "Iveco E4 / E5 - 10 +"
+          [4]=>
+          string(28) "Iveco E4 / E5 - Less Than 10"
+          [5]=>
+          string(28) "Iveco E4/E5/E6 - Less Than 3"
+        }
+        ["features"]=>
+        object(stdClass)#232 (1) {
+          ["search"]=>
+          bool(true)
+        }
+      }
+      [14]=>
+      object(stdClass)#233 (11) {
+        ["id"]=>
+        int(27)
+        ["name"]=>
+        string(13) "Renault Fleet"
+        ["canonicalName"]=>
+        string(13) "renault-fleet"
+        ["description"]=>
+        string(13) "Renault Fleet"
+        ["visibility"]=>
+        object(stdClass)#234 (5) {
+          ["4"]=>
+          bool(true)
+          ["8"]=>
+          bool(false)
+          ["32"]=>
+          bool(true)
+          ["128"]=>
+          bool(true)
+          ["256"]=>
+          bool(true)
+        }
+        ["permissions"]=>
+        object(stdClass)#235 (6) {
+          ["1"]=>
+          bool(true)
+          ["2"]=>
+          bool(true)
+          ["4"]=>
+          bool(true)
+          ["8"]=>
+          bool(true)
+          ["16"]=>
+          bool(true)
+          ["32"]=>
+          bool(true)
+        }
+        ["type"]=>
+        string(7) "options"
+        ["enabled"]=>
+        bool(true)
+        ["options"]=>
+        array(1) {
+          [0]=>
+          object(stdClass)#236 (2) {
+            ["id"]=>
+            int(16)
+            ["name"]=>
+            string(25) "Allow multiple selections"
+          }
+        }
+        ["multiValues"]=>
+        array(6) {
+          [0]=>
+          string(16) "Renault E6 - 50+"
+          [1]=>
+          string(20) "Renault E6 - 11 - 49"
+          [2]=>
+          string(25) "Renault E6 - Less Than 10"
+          [3]=>
+          string(22) "Renault E4 / E5 - 10 +"
+          [4]=>
+          string(30) "Renault E4 / E5 - Less Than 10"
+          [5]=>
+          string(30) "Renault E4/E5/E6 - Less Than 3"
+        }
+        ["features"]=>
+        object(stdClass)#237 (1) {
+          ["search"]=>
+          bool(true)
+        }
+      }
+      [15]=>
+      object(stdClass)#238 (11) {
+        ["id"]=>
+        int(28)
+        ["name"]=>
+        string(8) "Facebook"
+        ["canonicalName"]=>
+        string(8) "facebook"
+        ["description"]=>
+        string(8) "Facebook"
+        ["visibility"]=>
+        object(stdClass)#239 (5) {
+          ["4"]=>
+          bool(true)
+          ["8"]=>
+          bool(false)
+          ["32"]=>
+          bool(true)
+          ["128"]=>
+          bool(true)
+          ["256"]=>
+          bool(true)
+        }
+        ["permissions"]=>
+        object(stdClass)#240 (6) {
+          ["1"]=>
+          bool(true)
+          ["2"]=>
+          bool(true)
+          ["4"]=>
+          bool(true)
+          ["8"]=>
+          bool(true)
+          ["16"]=>
+          bool(true)
+          ["32"]=>
+          bool(true)
+        }
+        ["type"]=>
+        string(7) "options"
+        ["enabled"]=>
+        bool(true)
+        ["options"]=>
+        array(2) {
+          [0]=>
+          object(stdClass)#241 (2) {
+            ["id"]=>
+            int(16)
+            ["name"]=>
+            string(25) "Allow multiple selections"
+          }
+          [1]=>
+          object(stdClass)#242 (2) {
+            ["id"]=>
+            int(32)
+            ["name"]=>
+            string(37) "Render multi selections as checkboxes"
+          }
+        }
+        ["multiValues"]=>
+        array(4) {
+          [0]=>
+          string(28) "Facebook Friend Request Sent"
+          [1]=>
+          string(18) "Facebook Connected"
+          [2]=>
+          string(19) "No Facebook Account"
+          [3]=>
+          string(12) "Not Required"
+        }
+        ["features"]=>
+        object(stdClass)#243 (1) {
+          ["search"]=>
+          bool(true)
+        }
+      }
+      [16]=>
+      object(stdClass)#244 (11) {
+        ["id"]=>
+        int(29)
+        ["name"]=>
+        string(13) "Facebook Link"
+        ["canonicalName"]=>
+        string(13) "facebook-link"
+        ["description"]=>
+        string(13) "Facebook Link"
+        ["visibility"]=>
+        object(stdClass)#245 (5) {
+          ["4"]=>
+          bool(true)
+          ["8"]=>
+          bool(false)
+          ["32"]=>
+          bool(true)
+          ["128"]=>
+          bool(true)
+          ["256"]=>
+          bool(true)
+        }
+        ["permissions"]=>
+        object(stdClass)#246 (6) {
+          ["1"]=>
+          bool(true)
+          ["2"]=>
+          bool(true)
+          ["4"]=>
+          bool(true)
+          ["8"]=>
+          bool(true)
+          ["16"]=>
+          bool(true)
+          ["32"]=>
+          bool(true)
+        }
+        ["type"]=>
+        string(4) "text"
+        ["enabled"]=>
+        bool(true)
+        ["options"]=>
+        array(0) {
+        }
+        ["multiValues"]=>
+        array(0) {
+        }
+        ["features"]=>
+        object(stdClass)#247 (1) {
+          ["search"]=>
+          bool(true)
+        }
+      }
+      [17]=>
+      object(stdClass)#248 (11) {
+        ["id"]=>
+        int(30)
+        ["name"]=>
+        string(8) "Linkedin"
+        ["canonicalName"]=>
+        string(8) "linkedin"
+        ["description"]=>
+        string(8) "Linkedin"
+        ["visibility"]=>
+        object(stdClass)#249 (5) {
+          ["4"]=>
+          bool(true)
+          ["8"]=>
+          bool(false)
+          ["32"]=>
+          bool(true)
+          ["128"]=>
+          bool(true)
+          ["256"]=>
+          bool(true)
+        }
+        ["permissions"]=>
+        object(stdClass)#250 (6) {
+          ["1"]=>
+          bool(true)
+          ["2"]=>
+          bool(true)
+          ["4"]=>
+          bool(true)
+          ["8"]=>
+          bool(true)
+          ["16"]=>
+          bool(true)
+          ["32"]=>
+          bool(true)
+        }
+        ["type"]=>
+        string(7) "options"
+        ["enabled"]=>
+        bool(true)
+        ["options"]=>
+        array(2) {
+          [0]=>
+          object(stdClass)#251 (2) {
+            ["id"]=>
+            int(16)
+            ["name"]=>
+            string(25) "Allow multiple selections"
+          }
+          [1]=>
+          object(stdClass)#252 (2) {
+            ["id"]=>
+            int(32)
+            ["name"]=>
+            string(37) "Render multi selections as checkboxes"
+          }
+        }
+        ["multiValues"]=>
+        array(4) {
+          [0]=>
+          string(28) "Linkedin Friend Request Sent"
+          [1]=>
+          string(18) "Linkedin Connected"
+          [2]=>
+          string(19) "No Linkedin Account"
+          [3]=>
+          string(12) "Not Required"
+        }
+        ["features"]=>
+        object(stdClass)#253 (1) {
+          ["search"]=>
+          bool(true)
+        }
+      }
+      [18]=>
+      object(stdClass)#254 (11) {
+        ["id"]=>
+        int(31)
+        ["name"]=>
+        string(13) "Linkedin Link"
+        ["canonicalName"]=>
+        string(13) "linkedin-link"
+        ["description"]=>
+        string(13) "Linkedin Link"
+        ["visibility"]=>
+        object(stdClass)#255 (5) {
+          ["4"]=>
+          bool(true)
+          ["8"]=>
+          bool(false)
+          ["32"]=>
+          bool(true)
+          ["128"]=>
+          bool(true)
+          ["256"]=>
+          bool(true)
+        }
+        ["permissions"]=>
+        object(stdClass)#256 (6) {
+          ["1"]=>
+          bool(true)
+          ["2"]=>
+          bool(true)
+          ["4"]=>
+          bool(true)
+          ["8"]=>
+          bool(true)
+          ["16"]=>
+          bool(true)
+          ["32"]=>
+          bool(true)
+        }
+        ["type"]=>
+        string(4) "text"
+        ["enabled"]=>
+        bool(true)
+        ["options"]=>
+        array(0) {
+        }
+        ["multiValues"]=>
+        array(0) {
+        }
+        ["features"]=>
+        object(stdClass)#257 (1) {
+          ["search"]=>
+          bool(true)
+        }
+      }
+      [19]=>
+      object(stdClass)#258 (11) {
+        ["id"]=>
+        int(33)
+        ["name"]=>
+        string(9) "Job Title"
+        ["canonicalName"]=>
+        string(9) "job-title"
+        ["description"]=>
+        string(9) "Job Title"
+        ["visibility"]=>
+        object(stdClass)#259 (5) {
+          ["4"]=>
+          bool(true)
+          ["8"]=>
+          bool(false)
+          ["32"]=>
+          bool(true)
+          ["128"]=>
+          bool(true)
+          ["256"]=>
+          bool(true)
+        }
+        ["permissions"]=>
+        object(stdClass)#260 (6) {
+          ["1"]=>
+          bool(true)
+          ["2"]=>
+          bool(true)
+          ["4"]=>
+          bool(true)
+          ["8"]=>
+          bool(true)
+          ["16"]=>
+          bool(true)
+          ["32"]=>
+          bool(true)
+        }
+        ["type"]=>
+        string(4) "text"
+        ["enabled"]=>
+        bool(true)
+        ["options"]=>
+        array(0) {
+        }
+        ["multiValues"]=>
+        array(0) {
+        }
+        ["features"]=>
+        object(stdClass)#261 (1) {
+          ["search"]=>
+          bool(false)
+        }
+      }
+      [20]=>
+      object(stdClass)#262 (11) {
+        ["id"]=>
+        int(35)
+        ["name"]=>
+        string(10) "Created By"
+        ["canonicalName"]=>
+        string(10) "created-by"
+        ["description"]=>
+        string(10) "Created By"
+        ["visibility"]=>
+        object(stdClass)#263 (5) {
+          ["4"]=>
+          bool(true)
+          ["8"]=>
+          bool(false)
+          ["32"]=>
+          bool(true)
+          ["128"]=>
+          bool(true)
+          ["256"]=>
+          bool(true)
+        }
+        ["permissions"]=>
+        object(stdClass)#264 (6) {
+          ["1"]=>
+          bool(true)
+          ["2"]=>
+          bool(true)
+          ["4"]=>
+          bool(true)
+          ["8"]=>
+          bool(true)
+          ["16"]=>
+          bool(true)
+          ["32"]=>
+          bool(true)
+        }
+        ["type"]=>
+        string(7) "options"
+        ["enabled"]=>
+        bool(true)
+        ["options"]=>
+        array(1) {
+          [0]=>
+          object(stdClass)#265 (2) {
+            ["id"]=>
+            int(1)
+            ["name"]=>
+            string(8) "Required"
+          }
+        }
+        ["multiValues"]=>
+        array(0) {
+        }
+        ["features"]=>
+        object(stdClass)#266 (1) {
+          ["search"]=>
+          bool(false)
+        }
+      }
+    }
+  }
+
+
+  function fetch_custom_fields() {
+    $ci = & get_instance();
+    $ci->load->model('settings');
+
+    $headers = ['Authorization: '.$ci->settings->get_value(Settings::FIXABLY_API_KEY), 'Accept: application/json'];
+
+    //$ws_url = get_fixably_api_url()."customers";
+    $ws_url = get_fixably_api_url()."custom-fields";
+
+    $resp = json_decode( curl($ws_url, $headers));
+    /*
+
+    "Mercedes Fleet"
+string(12) "Scania Fleet"
+string(11) "Volvo Fleet"
+string(9) "DAF Fleet"
+string(9) "MAN Fleet"
+string(11) "Iveco Fleet"
+string(13) "Renault Fleet"
+*/
+
+$fleets = array();
+  foreach($resp->users->fields as $field) {
+    if(in_array ($field->name, array("Mercedes Fleet", "Scania Fleet", "Volvo Fleet", "DAF Fleet", "MAN Fleet", "Iveco Fleet", "Renault Fleet"))) {
+      $fleets[$field->name] = $field->multiValues;
+
+    }
+
+
+  }
+    var_dump(serialize($fleets));
+exit();
+
+
+    if(!$resp) {
+      throw new Exception ("fixably_fetch_custom_fields - Something failed, no results returned.");
+    }
+    if(isset($resp->status)) {
+      throw new Exception ("fixably_fetch_custom_fields - Error, ".$resp->message);
+    }
+
+  }

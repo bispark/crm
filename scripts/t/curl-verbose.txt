@@ -1,0 +1,62 @@
+Host onlinetoolsuat.ups.com:443 was resolved.
+* IPv6: 2405:200:1630:49d::aef, 2405:200:1630:484::aef
+* IPv4: 23.200.49.42
+*   Trying [2405:200:1630:49d::aef]:443...
+* ALPN: curl offers h2,http/1.1
+* SSL connection using TLSv1.3 / TLS_AES_256_GCM_SHA384 / x25519 / id-ecPublicKey
+* ALPN: server accepted h2
+* Server certificate:
+*  subject: C=US; ST=Georgia; L=Atlanta; O=United Parcel Service, Inc.; CN=onlinetools.ups.com
+*  start date: Feb  5 00:00:00 2026 GMT
+*  expire date: Feb  4 23:59:59 2027 GMT
+*  subjectAltName: host "onlinetoolsuat.ups.com" matched cert's "onlinetoolsuat.ups.com"
+*  issuer: C=US; O=DigiCert Inc; CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1
+*  SSL certificate verify result: unable to get local issuer certificate (20), continuing anyway.
+*   Certificate level 0: Public key type EC/prime256v1 (256/128 Bits/secBits), signed using sha256WithRSAEncryption
+*   Certificate level 1: Public key type RSA (2048/112 Bits/secBits), signed using sha256WithRSAEncryption
+* Connected to onlinetoolsuat.ups.com (2405:200:1630:49d::aef) port 443
+* using HTTP/2
+* [HTTP/2] [1] OPENED stream for https://onlinetoolsuat.ups.com/ent-services/security/v1/oauth/token
+* [HTTP/2] [1] [:method: POST]
+* [HTTP/2] [1] [:scheme: https]
+* [HTTP/2] [1] [:authority: onlinetoolsuat.ups.com]
+* [HTTP/2] [1] [:path: /ent-services/security/v1/oauth/token]
+* [HTTP/2] [1] [accept: */*]
+* [HTTP/2] [1] [accept-encoding: 1]
+* [HTTP/2] [1] [authorization: Basic ZUE0WmpIa29UZjRqUURWQ3cyVGZpWDlyUzNPckdjckI3d2RqbVZSQURZc1lMOTRBOkFEaGoyR2RNVFZIN1NPR0tHR2hQQzVnY1c3NXd5TW9FS0ExeEdkT2tucEdjbVdvT2Zqb2RzTnpHMDBrak9HMWo=]
+* [HTTP/2] [1] [content-type: application/x-www-form-urlencoded]
+* [HTTP/2] [1] [x-merge-tag: cve-crm-production]
+* [HTTP/2] [1] [content-length: 29]
+> POST /ent-services/security/v1/oauth/token HTTP/2
+Host: onlinetoolsuat.ups.com
+Accept: */*
+Accept-Encoding: 1
+Authorization: Basic ZUE0WmpIa29UZjRqUURWQ3cyVGZpWDlyUzNPckdjckI3d2RqbVZSQURZc1lMOTRBOkFEaGoyR2RNVFZIN1NPR0tHR2hQQzVnY1c3NXd5TW9FS0ExeEdkT2tucEdjbVdvT2Zqb2RzTnpHMDBrak9HMWo=
+Content-Type: application/x-www-form-urlencoded
+x-merge-tag: cve-crm-production
+Content-Length: 29
+
+* upload completely sent off: 29 bytes
+< HTTP/2 401
+< content-type: application/json
+< errorcode: 10401
+< errordescription: ClientId is Invalid
+< x-frame-options: DENY
+< x-content-type-options: nosniff
+< x-xss-protection: 1; mode=block
+< access-control-max-age: 600
+< x-request-id: e77f05b2-1c4f-4c86-b9e6-5978ffc7ca32
+< content-length: 74
+< expires: Tue, 14 Apr 2026 08:49:49 GMT
+< cache-control: max-age=0, no-cache, no-store
+< pragma: no-cache
+< date: Tue, 14 Apr 2026 08:49:49 GMT
+< server-timing: cdn-cache; desc=MISS
+< server-timing: edge; dur=823
+< server-timing: origin; dur=268
+< ak-grn-1: 0.4f882c31.1776156588.faaed3be
+< strict-transport-security: max-age=63072000 ; includeSubDomains ; preload
+< server-timing: ak_p; desc="1776156587610_825002063_4205761470_108869_270066_12_158_15";dur=1
+<
+* Connection #0 to host onlinetoolsuat.ups.com left intact
+string(74) "{"response":{"errors":[{"code":"10401","message":"ClientId is Invalid"}]}}"
